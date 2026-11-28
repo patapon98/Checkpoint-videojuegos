@@ -1,0 +1,70 @@
+{
+  "id": "xenoblade-chronicles-3-switch-2-edition-detalles",
+  "important": false,
+  "category": {
+    "es": "Juegos"
+  },
+  "date": "2026-11-27",
+  "addedAt": "2026-11-28T17:36:03Z",
+  "featured": false,
+  "tone": "games",
+  "title": {
+    "es": "Xenoblade Chronicles 3 detalla su edición para Switch 2 antes del 3 de diciembre"
+  },
+  "summary": {
+    "es": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition llegará el 3 de diciembre con el héroe Shimmer, escenas nuevas con voces y mejoras a 4K y 60 fps. El tráiler oficial también presenta Heroes’ Vault, un modo de oleadas."
+  },
+  "why": {
+    "es": "La nueva edición no se limita a elevar la resolución y la fluidez del juego de Monolith Soft. Shimmer amplía el grupo con ataques rápidos y el poder de prever el futuro, mientras Heroes’ Vault propone formar aliados y mejoras durante cada misión."
+  },
+  "homeDetails": {
+    "es": [
+      "La versión para Switch 2 ofrecerá resolución 4K en televisores compatibles, Full HD en el modo portátil y una presentación a 60 fotogramas por segundo. Nintendo también confirma escenas de evento recién dobladas para acompañar el regreso de Noah, Mio y el resto del grupo.",
+      "Heroes’ Vault enfrentará al jugador a oleadas de enemigos y llenará un medidor con cada victoria. Ese recurso permitirá reforzar habilidades y sumar aliados durante la misión antes de combatir contra un adversario final especialmente poderoso."
+    ]
+  },
+  "emphasis": {
+    "es": [
+      "llegará el 3 de diciembre",
+      "el héroe Shimmer",
+      "Heroes’ Vault, un modo de oleadas"
+    ]
+  },
+  "ticker": {
+    "keyword": {
+      "es": "Xenoblade Chronicles 3"
+    },
+    "copy": {
+      "es": "Xenoblade Chronicles 3 revela a Shimmer y el nuevo modo Heroes’ Vault para Switch 2"
+    }
+  },
+  "trailer": {
+    "url": "https://www.youtube.com/watch?v=2ohfoM2k4dI",
+    "label": {
+      "es": "Ver el tráiler general oficial"
+    }
+  },
+  "sources": [
+    {
+      "label": "Nintendo",
+      "type": {
+        "es": "Anuncio oficial con la fecha, el nuevo héroe, el modo Heroes’ Vault y las mejoras técnicas"
+      },
+      "url": "https://www.nintendo.com/ph/news/article/5KOvdG1RBDP6fPRRs3udIN"
+    },
+    {
+      "label": "Nintendo",
+      "type": {
+        "es": "Ficha oficial de la edición para Nintendo Switch 2"
+      },
+      "url": "https://www.nintendo.com/us/store/products/xenoblade-chronicles-3-nintendo-switch-2-edition-switch-2/"
+    },
+    {
+      "label": "Nintendo",
+      "type": {
+        "es": "Tráiler general oficial de Xenoblade Chronicles 3 – Nintendo Switch 2 Edition"
+      },
+      "url": "https://www.youtube.com/watch?v=2ohfoM2k4dI"
+    }
+  ]
+}

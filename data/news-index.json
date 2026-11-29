@@ -1,5 +1,69 @@
 [
   {
+    "id": "silksong-sea-of-sorrow-fecha-team-cherry-presents",
+    "important": true,
+    "category": {
+      "es": "Lanzamientos"
+    },
+    "date": "2026-11-27",
+    "publishedAt": "2026-11-27T15:00:00Z",
+    "addedAt": "2026-11-29T14:51:01Z",
+    "featured": false,
+    "tone": "launch",
+    "title": {
+      "es": "Sea of Sorrow llegará gratis a Silksong el 11 de diciembre"
+    },
+    "summary": {
+      "es": "Team Cherry lanzará Sea of Sorrow, la primera gran expansión de Hollow Knight: Silksong, el 11 de diciembre. El contenido será gratuito para todos los jugadores y recorrerá un océano olvidado de Pharloom con islas, fortalezas y cavernas submarinas."
+    },
+    "why": {
+      "es": "El anuncio también estrena Team Cherry Presents, un sello que publicará tres juegos independientes: Blokkan: Secret of the Walking City, Radio Rain y The Botanist and the Translator. Ninguno tiene todavía fecha de lanzamiento."
+    },
+    "homeDetails": {
+      "es": [
+        "Sea of Sorrow ampliará Silksong por encima y por debajo del mar, con nuevos personajes, jefes y música de Christopher Larkin. Team Cherry presentó el contenido con un tráiler de lanzamiento y lo describe como la primera gran actualización del juego.",
+        "La misma emisión reveló que Huy Le se incorpora como cuarto miembro de Team Cherry y ejercerá como director técnico y apoyo continuado de los títulos de Team Cherry Presents. El estudio ya ha abierto las páginas de los tres proyectos para añadirlos a la lista de deseados, pero mantiene sus fechas sin anunciar."
+      ]
+    },
+    "emphasis": {
+      "es": [
+        "la primera gran expansión de Hollow Knight: Silksong",
+        "el 11 de diciembre",
+        "un sello que publicará tres juegos independientes"
+      ]
+    },
+    "ticker": {
+      "keyword": {
+        "es": "Sea of Sorrow"
+      },
+      "copy": {
+        "es": "Sea of Sorrow llegará gratis a Silksong el 11 de diciembre"
+      }
+    },
+    "trailer": {
+      "url": "https://www.youtube.com/watch?v=7hj4g173FhM",
+      "label": {
+        "es": "Ver tráiler oficial de lanzamiento"
+      }
+    },
+    "sources": [
+      {
+        "label": "Team Cherry",
+        "type": {
+          "es": "Anuncio oficial de la fecha, el contenido de la expansión y el nuevo sello editorial"
+        },
+        "url": "https://www.teamcherry.com.au/blog/its-cherry-time"
+      },
+      {
+        "label": "Team Cherry en YouTube",
+        "type": {
+          "es": "Tráiler oficial de lanzamiento de Sea of Sorrow"
+        },
+        "url": "https://www.youtube.com/watch?v=7hj4g173FhM"
+      }
+    ]
+  },
+  {
     "id": "exoprimal-cierre-servidores-septiembre-2027",
     "important": true,
     "category": {

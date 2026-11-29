@@ -1,5 +1,62 @@
 [
   {
+    "id": "exoprimal-cierre-servidores-septiembre-2027",
+    "important": true,
+    "category": {
+      "es": "Industria"
+    },
+    "date": "2026-11-25",
+    "addedAt": "2026-11-29T00:20:28Z",
+    "featured": false,
+    "tone": "industry",
+    "title": {
+      "es": "Exoprimal cerrará sus servidores el 30 de septiembre de 2027"
+    },
+    "summary": {
+      "es": "Capcom retirará Exoprimal y todos sus DLC de las tiendas el 31 de marzo de 2027. El servicio terminará el 30 de septiembre y el juego dejará de ser jugable en todas las plataformas."
+    },
+    "why": {
+      "es": "El cierre afecta a PS5, PS4, Xbox Series, Xbox One y PC. Capcom permitirá volver a descargar el título solo hasta el final del servicio y no ha anunciado una modalidad sin conexión que preserve el acceso después de esa fecha."
+    },
+    "homeDetails": {
+      "es": [
+        "Los niveles prémium de los cuatro pases de supervivencia dejaron de venderse el 25 de noviembre de 2026. La siguiente etapa llegará el 31 de marzo de 2027, cuando Capcom retirará de las tiendas el juego, sus contenidos descargables y el resto de productos asociados.",
+        "Quienes ya tengan Exoprimal podrán descargarlo de nuevo entre la retirada comercial y el cierre de los servidores. Esa posibilidad desaparecerá con el final del servicio el 30 de septiembre, momento a partir del cual el título completo quedará inaccesible para sus compradores."
+      ]
+    },
+    "emphasis": {
+      "es": [
+        "retirará Exoprimal y todos sus DLC de las tiendas",
+        "el juego dejará de ser jugable en todas las plataformas",
+        "no ha anunciado una modalidad sin conexión"
+      ]
+    },
+    "ticker": {
+      "keyword": {
+        "es": "Exoprimal"
+      },
+      "copy": {
+        "es": "Exoprimal cerrará sus servidores el 30 de septiembre de 2027"
+      }
+    },
+    "sources": [
+      {
+        "label": "Capcom",
+        "type": {
+          "es": "Anuncio oficial en español con la retirada comercial y la fecha del cierre del servicio"
+        },
+        "url": "https://info.exoprimal.com/es-es/pages/important_261125_001/"
+      },
+      {
+        "label": "Steam",
+        "type": {
+          "es": "Ficha oficial de la tienda con el anuncio del fin del servicio"
+        },
+        "url": "https://store.steampowered.com/app/1286320/Exoprimal/"
+      }
+    ]
+  },
+  {
     "id": "xenoblade-chronicles-3-switch-2-edition-detalles",
     "important": false,
     "category": {

@@ -5562,6 +5562,58 @@
       "trailer": "https://www.youtube.com/watch?v=Ay7aUFfZ9os"
     },
     {
+      "id": "aeterna-lucis",
+      "title": "Aeterna Lucis",
+      "headingHtml": "Aeterna Lucis",
+      "date": "2026-12-03",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2",
+      "image": {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2710920/3ae36b3a33ff9071e57b1af4ed224c8caacadba8/header.jpg?t=1793913486",
+        "alt": "Aeterna Lucis",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/2710920/Aeterna_Lucis/",
+        "title": "Wishlist en Steam",
+        "ariaLabel": "Añadir Aeterna Lucis a la lista de deseados en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 55,
+      "source": {
+        "url": "https://aeternathegame.com/en/games/aeterna-lucis/",
+        "official": true,
+        "host": "aeternathegame.com",
+        "checkedAt": "2026-11-29",
+        "evidence": {
+          "title": "Aeterna Lucis",
+          "releaseDate": "2026-12-03",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=ACrxcF2UgRg"
+    },
+    {
       "id": "dragon-quest-monsters-the-withered-world",
       "title": "DRAGON QUEST MONSTERS: The Withered World",
       "headingHtml": "DRAGON QUEST MONSTERS: The Withered World",

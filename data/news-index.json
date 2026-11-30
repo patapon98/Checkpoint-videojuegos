@@ -1,5 +1,69 @@
 [
   {
+    "id": "monster-hunter-wilds-pack-switch-2-retraso-singapur-malasia",
+    "important": false,
+    "category": {
+      "es": "Lanzamientos"
+    },
+    "date": "2026-11-27",
+    "addedAt": "2026-11-30T05:50:28Z",
+    "featured": false,
+    "tone": "games",
+    "title": {
+      "es": "Nintendo retrasa en Singapur y Malasia el pack de Switch 2 con Monster Hunter Wilds"
+    },
+    "summary": {
+      "es": "Nintendo ha aplazado en Singapur y Malasia el paquete de Switch 2 con Monster Hunter Wilds, previsto inicialmente para el 4 de diciembre. La compañía atribuye el cambio a circunstancias logísticas y todavía no ha comunicado una nueva fecha."
+    },
+    "why": {
+      "es": "El aviso afecta al paquete de consola y juego anunciado para ambos mercados. Nintendo mantiene el 4 de diciembre en las fichas del juego independiente, por lo que el comunicado no confirma un retraso general de Monster Hunter Wilds en Switch 2."
+    },
+    "homeDetails": {
+      "es": [
+        "El paquete incluye una consola Nintendo Switch 2, un código de descarga del juego completo, tres meses de Nintendo Switch Online y los objetos digitales Hunter Layered Armor Guild Knight y Hope Charm.",
+        "Nintendo Singapore publicó el mismo aviso en sus portales de Singapur y Malasia. La empresa no concretó cuánto durará el aplazamiento y se limitó a indicar que anunciará la fecha revisada más adelante."
+      ]
+    },
+    "emphasis": {
+      "es": [
+        "el paquete de Switch 2 con Monster Hunter Wilds",
+        "circunstancias logísticas",
+        "todavía no ha comunicado una nueva fecha"
+      ]
+    },
+    "ticker": {
+      "keyword": {
+        "es": "Monster Hunter Wilds"
+      },
+      "copy": {
+        "es": "Monster Hunter Wilds pierde la fecha del 4 de diciembre en su pack de Switch 2 para Singapur y Malasia"
+      }
+    },
+    "sources": [
+      {
+        "label": "Nintendo Singapur",
+        "type": {
+          "es": "Aviso oficial del aplazamiento y de la causa logística"
+        },
+        "url": "https://www.nintendo.com/sg/news/article/5LMq0Yj4lKkLczaChlKECY"
+      },
+      {
+        "label": "Nintendo Malasia",
+        "type": {
+          "es": "Aviso oficial del aplazamiento para el mercado de Malasia"
+        },
+        "url": "https://www.nintendo.com/my/news/article/5LMq0Yj4lKkLczaChlKECY"
+      },
+      {
+        "label": "Nintendo Singapur",
+        "type": {
+          "es": "Anuncio oficial original con la fecha y el contenido del paquete"
+        },
+        "url": "https://www.nintendo.com/sg/news/article/3ov5R9qtj1m7omUcGpnh68"
+      }
+    ]
+  },
+  {
     "id": "silksong-sea-of-sorrow-fecha-team-cherry-presents",
     "important": true,
     "category": {

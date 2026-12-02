@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "region": "España y Europa",
   "settings": {
     "archiveMonths": 1,
@@ -7759,6 +7759,52 @@
       "trailer": "https://www.youtube.com/watch?v=fFyl6UHbKXs"
     },
     {
+      "id": "kirby-and-the-world-beyond",
+      "title": "Kirby and the World Beyond",
+      "headingHtml": "Kirby and the World Beyond",
+      "date": "2027-03-04",
+      "platformKeys": [
+        "switch"
+      ],
+      "platformsHtml": "Switch 2",
+      "image": {
+        "src": "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/125703-nintendo-kirby-and-the-world-beyond-2000x2000",
+        "alt": "Kirby and the World Beyond",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-125703/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver ficha oficial de Kirby and the World Beyond"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 80,
+      "source": {
+        "url": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-125703/",
+        "official": true,
+        "host": "www.nintendo.com",
+        "checkedAt": "2026-12-02",
+        "evidence": {
+          "title": "Kirby and the World Beyond",
+          "releaseDate": "2027-03-04",
+          "platforms": [
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=o0PrjF7u8ow"
+    },
+    {
       "id": "gundam-rogue-orbit",
       "title": "GUNDAM ROGUE ORBIT",
       "headingHtml": "GUNDAM ROGUE ORBIT",
@@ -8121,6 +8167,56 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=G5iFil7KIIg"
+    },
+    {
+      "id": "lufia-i-ii-the-sinistrals-saga",
+      "title": "Lufia I & II The Sinistrals Saga",
+      "headingHtml": "Lufia I & II The Sinistrals Saga",
+      "date": "2027-04-22",
+      "platformKeys": [
+        "ps5",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · PC · Switch · Switch 2",
+      "image": {
+        "src": "https://taito.co.jp/Content/images/estpolis/teaser_mainVisual_island.webp",
+        "alt": "Lufia I & II The Sinistrals Saga",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://clearrivergames.com/games/lufia-i-ii-the-sinistrals-saga/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver ficha oficial de Lufia I & II The Sinistrals Saga"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Recopilatorio",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://clearrivergames.com/games/lufia-i-ii-the-sinistrals-saga/",
+        "official": true,
+        "host": "clearrivergames.com",
+        "checkedAt": "2026-12-02",
+        "evidence": {
+          "title": "Lufia I & II The Sinistrals Saga",
+          "releaseDate": "2027-04-22",
+          "platforms": [
+            "ps5",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=0oNm_yt4h7s"
     },
     {
       "id": "the-eminence-in-shadow-phantom-echoes",

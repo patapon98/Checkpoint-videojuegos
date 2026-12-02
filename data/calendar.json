@@ -7768,8 +7768,6 @@
       ],
       "platformsHtml": "Switch 2",
       "image": {
-        "provider": "rawg",
-        "query": "Kirby and the World Beyond",
         "src": "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/125703-nintendo-kirby-and-the-world-beyond-2000x2000",
         "alt": "Kirby and the World Beyond",
         "className": "",
@@ -8182,8 +8180,6 @@
       ],
       "platformsHtml": "PS5 · PC · Switch · Switch 2",
       "image": {
-        "provider": "rawg",
-        "query": "Lufia I & II The Sinistrals Saga",
         "src": "https://taito.co.jp/Content/images/estpolis/teaser_mainVisual_island.webp",
         "alt": "Lufia I & II The Sinistrals Saga",
         "className": "",

@@ -6735,58 +6735,6 @@
       "trailer": "https://www.youtube.com/watch?v=sZX1EsTg6ZY"
     },
     {
-      "id": "temtem-swarm-switch",
-      "title": "Temtem: Swarm",
-      "headingHtml": "Temtem: Swarm <span class=\"tag-dlc\">Nueva plataforma</span>",
-      "date": "2027-01-21",
-      "platformKeys": [
-        "switch"
-      ],
-      "platformsHtml": "Switch",
-      "image": {
-        "provider": "rawg",
-        "query": "Temtem: Swarm",
-        "src": "https://media.rawg.io/media/screenshots/d9d/d9d1e3d0a820f3352975f8c5b723f28d.jpg",
-        "alt": "Temtem: Swarm para Nintendo Switch",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false,
-        "rawgId": 992685,
-        "rawgSlug": "temtem-swarm",
-        "rawgPage": "https://rawg.io/games/temtem-swarm",
-        "rawgImageType": "background"
-      },
-      "store": {
-        "url": "https://www.nintendo.com/us/store/products/temtem-swarm-switch/",
-        "title": "Ver en Nintendo eShop",
-        "ariaLabel": "Ver Temtem: Swarm para Nintendo Switch en Nintendo eShop"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": "Nueva plataforma",
-      "badge": {
-        "class": "hype hype-mid",
-        "text": "Interesante"
-      },
-      "priority": 55,
-      "source": {
-        "url": "https://www.nintendo.com/us/store/products/temtem-swarm-switch/",
-        "official": true,
-        "host": "www.nintendo.com",
-        "checkedAt": "2026-11-21",
-        "evidence": {
-          "title": "Temtem: Swarm",
-          "releaseDate": "2027-01-21",
-          "platforms": [
-            "switch"
-          ]
-        }
-      },
-      "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=HTJG447B4ak"
-    },
-    {
       "id": "panzer-dragoon-zwei-remake",
       "title": "Panzer Dragoon Zwei: Remake",
       "headingHtml": "Panzer Dragoon Zwei: Remake",
@@ -6837,6 +6785,58 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=HMdg9Q3O2j0"
+    },
+    {
+      "id": "temtem-swarm-switch",
+      "title": "Temtem: Swarm",
+      "headingHtml": "Temtem: Swarm <span class=\"tag-dlc\">Nueva plataforma</span>",
+      "date": "2027-01-21",
+      "platformKeys": [
+        "switch"
+      ],
+      "platformsHtml": "Switch",
+      "image": {
+        "provider": "rawg",
+        "query": "Temtem: Swarm",
+        "src": "https://media.rawg.io/media/screenshots/d9d/d9d1e3d0a820f3352975f8c5b723f28d.jpg",
+        "alt": "Temtem: Swarm para Nintendo Switch",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 992685,
+        "rawgSlug": "temtem-swarm",
+        "rawgPage": "https://rawg.io/games/temtem-swarm",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://www.nintendo.com/us/store/products/temtem-swarm-switch/",
+        "title": "Ver en Nintendo eShop",
+        "ariaLabel": "Ver Temtem: Swarm para Nintendo Switch en Nintendo eShop"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Nueva plataforma",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 55,
+      "source": {
+        "url": "https://www.nintendo.com/us/store/products/temtem-swarm-switch/",
+        "official": true,
+        "host": "www.nintendo.com",
+        "checkedAt": "2026-11-21",
+        "evidence": {
+          "title": "Temtem: Swarm",
+          "releaseDate": "2027-01-21",
+          "platforms": [
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=HTJG447B4ak"
     },
     {
       "id": "forza-horizon-6-ps5",
@@ -8525,5 +8525,5 @@
       "trailer": "https://www.youtube.com/watch?v=xDTTmhk7ME4"
     }
   ],
-  "renderState": "522da348b9d0"
+  "renderState": "d5aa72620bd6"
 }

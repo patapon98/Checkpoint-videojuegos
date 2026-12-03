@@ -6799,8 +6799,6 @@
       ],
       "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2",
       "image": {
-        "provider": "rawg",
-        "query": "Panzer Dragoon Zwei: Remake",
         "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3417530/3895a78657b1dc8bbc3162e7565065fdd31f178f/header.jpg?t=1796213007",
         "alt": "Panzer Dragoon Zwei: Remake",
         "className": "",
@@ -7766,12 +7764,16 @@
       "image": {
         "provider": "rawg",
         "query": "State of Decay 3",
-        "src": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/DTWallpaper-V4-1920x1080-1-e82dafcd47b8288d9463-1600x900.jpg",
+        "src": "https://media.rawg.io/media/screenshots/322/3225bdc4ee8f3c84a0e4059a7e649fe4.jpg",
         "alt": "State of Decay 3",
         "className": "",
         "gridArt": "",
         "poster": "",
-        "legacy": false
+        "legacy": false,
+        "rawgId": 471022,
+        "rawgSlug": "state-of-decay-3",
+        "rawgPage": "https://rawg.io/games/state-of-decay-3",
+        "rawgImageType": "background"
       },
       "store": {
         "url": "https://www.xbox.com/en-US/games/state-of-decay-3",

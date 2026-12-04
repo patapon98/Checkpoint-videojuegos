@@ -6851,8 +6851,6 @@
       ],
       "platformsHtml": "PS5 · Xbox Series X|S · Xbox One · PC · Switch 2 · Switch",
       "image": {
-        "provider": "rawg",
-        "query": "Broken Sword - The Smoking Mirror: Reforged",
         "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3335460/header.jpg",
         "alt": "Broken Sword - The Smoking Mirror: Reforged",
         "className": "",
@@ -6902,8 +6900,6 @@
       ],
       "platformsHtml": "PC",
       "image": {
-        "provider": "rawg",
-        "query": "Dungeons & Dragons: Long Rest Tavern",
         "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2837690/header.jpg",
         "alt": "Dungeons & Dragons: Long Rest Tavern",
         "className": "",
@@ -8023,8 +8019,6 @@
       ],
       "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2",
       "image": {
-        "provider": "rawg",
-        "query": "Cassette Beasts 2002",
         "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3802140/header.jpg",
         "alt": "Cassette Beasts 2002",
         "className": "",
@@ -8234,8 +8228,6 @@
       ],
       "platformsHtml": "PS5 · Xbox Series X|S · PC",
       "image": {
-        "provider": "rawg",
-        "query": "The Talos Principle 3",
         "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3703630/header.jpg",
         "alt": "The Talos Principle 3",
         "className": "",

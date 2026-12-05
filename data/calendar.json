@@ -6111,6 +6111,54 @@
       "trailer": "https://www.youtube.com/watch?v=JBfwHgGESNg"
     },
     {
+      "id": "there-are-no-ghosts-at-the-grand-game-preview",
+      "title": "There Are No Ghosts at the Grand",
+      "headingHtml": "There Are No Ghosts at the Grand",
+      "date": "2026-12-09",
+      "platformKeys": [
+        "pc"
+      ],
+      "platformsHtml": "PC (Game Preview)",
+      "image": {
+        "provider": "rawg",
+        "query": "There Are No Ghosts at the Grand",
+        "src": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/NoGhostsAtTheGrand_KeyArt_1920x1080_GP-163ba1e7d419947b4032-1024x576.jpg",
+        "alt": "There Are No Ghosts at the Grand",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.xbox.com/es-ES/games/store/there-are-no-ghosts-at-the-grand-game-preview/9p3k1nzwsgfs",
+        "title": "Ver en Xbox",
+        "ariaLabel": "Ver There Are No Ghosts at the Grand (Game Preview) en Xbox"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 65,
+      "source": {
+        "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/",
+        "official": true,
+        "host": "news.xbox.com",
+        "checkedAt": "2026-12-05",
+        "evidence": {
+          "title": "There Are No Ghosts at the Grand",
+          "releaseDate": "2026-12-09",
+          "platforms": [
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=X-r01cJB8gE"
+    },
+    {
       "id": "attack-on-titan-3",
       "title": "Attack on Titan 3",
       "headingHtml": "Attack on Titan 3",

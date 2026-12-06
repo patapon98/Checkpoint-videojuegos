@@ -8569,6 +8569,60 @@
       "trailer": "https://www.youtube.com/watch?v=0oNm_yt4h7s"
     },
     {
+      "id": "kitaria-fables-2",
+      "title": "Kitaria Fables 2",
+      "headingHtml": "Kitaria Fables 2",
+      "date": "2027-04-22",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2",
+      "image": {
+        "provider": "rawg",
+        "query": "Kitaria Fables 2",
+        "src": "https://pqube.co.uk/wp-content/uploads/2026/04/WebsiteSlider-1.webp",
+        "alt": "Kitaria Fables 2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/3471750/Kitaria_Fables_2/",
+        "title": "Wishlist en Steam",
+        "ariaLabel": "Añadir Kitaria Fables 2 a la lista de deseados en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://pqube.co.uk/news/kitaria-fables-2-launches-22nd-april-2027-on-pc-consoles/",
+        "official": true,
+        "host": "pqube.co.uk",
+        "checkedAt": "2026-12-06",
+        "evidence": {
+          "title": "Kitaria Fables 2",
+          "releaseDate": "2027-04-22",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=QQ5_PtwTFhE"
+    },
+    {
       "id": "the-eminence-in-shadow-phantom-echoes",
       "title": "The Eminence in Shadow: Phantom Echoes",
       "headingHtml": "The Eminence in Shadow: Phantom Echoes",

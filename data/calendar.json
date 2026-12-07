@@ -6535,12 +6535,16 @@
       "image": {
         "provider": "rawg",
         "query": "Sanitarium Enhanced",
-        "src": "https://cdn.prod.website-files.com/5ed5c847e36fdf719f7440fc/6a87681f2956f6d5cd740eb4_SANITARIUM%20ENHANCED%2016BY9%20ART%201024.jpg",
+        "src": "https://media.rawg.io/media/screenshots/c1d/c1d14ef245bd9a4a83a96ff90e1986e7.jpg",
         "alt": "Sanitarium Enhanced",
         "className": "",
         "gridArt": "",
         "poster": "",
-        "legacy": false
+        "legacy": false,
+        "rawgId": 1021125,
+        "rawgSlug": "sanitarium-enhanced",
+        "rawgPage": "https://rawg.io/games/sanitarium-enhanced",
+        "rawgImageType": "background"
       },
       "store": {
         "url": "https://store.steampowered.com/app/4980620/Sanitarium_Enhanced/",

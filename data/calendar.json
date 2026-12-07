@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "region": "España y Europa",
   "settings": {
     "archiveMonths": 1,
@@ -8519,56 +8519,6 @@
       "trailer": "https://www.youtube.com/watch?v=G5iFil7KIIg"
     },
     {
-      "id": "lufia-i-ii-the-sinistrals-saga",
-      "title": "Lufia I & II The Sinistrals Saga",
-      "headingHtml": "Lufia I & II The Sinistrals Saga",
-      "date": "2027-04-22",
-      "platformKeys": [
-        "ps5",
-        "pc",
-        "switch"
-      ],
-      "platformsHtml": "PS5 · PC · Switch · Switch 2",
-      "image": {
-        "src": "https://taito.co.jp/Content/images/estpolis/teaser_mainVisual_island.webp",
-        "alt": "Lufia I & II The Sinistrals Saga",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false
-      },
-      "store": {
-        "url": "https://clearrivergames.com/games/lufia-i-ii-the-sinistrals-saga/",
-        "title": "Ver ficha oficial",
-        "ariaLabel": "Ver ficha oficial de Lufia I & II The Sinistrals Saga"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": "Recopilatorio",
-      "badge": {
-        "class": "hype hype-mid",
-        "text": "Interesante"
-      },
-      "priority": 60,
-      "source": {
-        "url": "https://clearrivergames.com/games/lufia-i-ii-the-sinistrals-saga/",
-        "official": true,
-        "host": "clearrivergames.com",
-        "checkedAt": "2026-12-02",
-        "evidence": {
-          "title": "Lufia I & II The Sinistrals Saga",
-          "releaseDate": "2027-04-22",
-          "platforms": [
-            "ps5",
-            "pc",
-            "switch"
-          ]
-        }
-      },
-      "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=0oNm_yt4h7s"
-    },
-    {
       "id": "kitaria-fables-2",
       "title": "Kitaria Fables 2",
       "headingHtml": "Kitaria Fables 2",
@@ -8619,6 +8569,56 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=QQ5_PtwTFhE"
+    },
+    {
+      "id": "lufia-i-ii-the-sinistrals-saga",
+      "title": "Lufia I & II The Sinistrals Saga",
+      "headingHtml": "Lufia I & II The Sinistrals Saga",
+      "date": "2027-04-22",
+      "platformKeys": [
+        "ps5",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · PC · Switch · Switch 2",
+      "image": {
+        "src": "https://taito.co.jp/Content/images/estpolis/teaser_mainVisual_island.webp",
+        "alt": "Lufia I & II The Sinistrals Saga",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://clearrivergames.com/games/lufia-i-ii-the-sinistrals-saga/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver ficha oficial de Lufia I & II The Sinistrals Saga"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Recopilatorio",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://clearrivergames.com/games/lufia-i-ii-the-sinistrals-saga/",
+        "official": true,
+        "host": "clearrivergames.com",
+        "checkedAt": "2026-12-02",
+        "evidence": {
+          "title": "Lufia I & II The Sinistrals Saga",
+          "releaseDate": "2027-04-22",
+          "platforms": [
+            "ps5",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=0oNm_yt4h7s"
     },
     {
       "id": "the-eminence-in-shadow-phantom-echoes",
@@ -8823,5 +8823,5 @@
       "trailer": "https://www.youtube.com/watch?v=xDTTmhk7ME4"
     }
   ],
-  "renderState": "2fdd0b4fe32e"
+  "renderState": "04c75dabd907"
 }

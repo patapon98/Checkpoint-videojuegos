@@ -6061,54 +6061,112 @@
       "trailer": "https://www.youtube.com/watch?v=ply0Klk0c1E"
     },
     {
-      "id": "jurassic-world-evolution-3-sanctuary-expansion",
-      "title": "Jurassic World Evolution 3: Sanctuary Expansion",
-      "headingHtml": "Jurassic World Evolution 3: Sanctuary Expansion",
+      "id": "ancestors-the-humankind-odyssey-current-gen",
+      "title": "Ancestors: The Humankind Odyssey",
+      "headingHtml": "Ancestors: The Humankind Odyssey <span class=\"tag-dlc\">Nueva plataforma</span>",
       "date": "2026-12-08",
       "platformKeys": [
         "ps5",
         "xbox",
-        "pc"
+        "switch"
       ],
-      "platformsHtml": "PS5 · Xbox Series X|S · PC",
+      "platformsHtml": "PS5 · Xbox Series X|S · Switch 2",
       "image": {
-        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5354250/header.jpg",
-        "alt": "Jurassic World Evolution 3: Sanctuary Expansion",
+        "provider": "rawg",
+        "query": "Ancestors: The Humankind Odyssey",
+        "src": "https://media.rawg.io/media/games/3ac/3acc7d1846c7c8206fdbc01fd8f2de54.jpg",
+        "alt": "Ancestors: The Humankind Odyssey para PS5, Xbox Series X|S y Nintendo Switch 2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 274760,
+        "rawgSlug": "ancestors-the-humankind-odyssey",
+        "rawgPage": "https://rawg.io/games/ancestors-the-humankind-odyssey",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://panachedigitalgames.com/en/blog/ancestors-en/new-features-and-updates-coming-to-ancestors/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Ancestors: The Humankind Odyssey"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Nueva plataforma",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 55,
+      "source": {
+        "url": "https://panachedigitalgames.com/en/blog/ancestors-en/new-features-and-updates-coming-to-ancestors/",
+        "official": true,
+        "host": "panachedigitalgames.com",
+        "checkedAt": "2026-12-08",
+        "evidence": {
+          "title": "Ancestors: The Humankind Odyssey",
+          "releaseDate": "2026-12-08",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=GMOBxxTEZWQ"
+    },
+    {
+      "id": "dont-fret",
+      "title": "Don't Fret",
+      "headingHtml": "Don't Fret",
+      "date": "2026-12-08",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2",
+      "image": {
+        "src": "https://dontfretgame.com/wp-content/plugins/dont-fret-site-suite/assets/main-capsule.webp",
+        "alt": "Don't Fret",
         "className": "",
         "gridArt": "",
         "poster": "",
         "legacy": false
       },
       "store": {
-        "url": "https://store.steampowered.com/app/5354250/Jurassic_World_Evolution_3_Sanctuary_Expansion/",
-        "title": "Wishlist en Steam",
-        "ariaLabel": "Añadir Jurassic World Evolution 3: Sanctuary Expansion a la lista de deseados en Steam"
+        "url": "https://store.playstation.com/en-au/concept/10019201",
+        "title": "Ver en PlayStation Store",
+        "ariaLabel": "Ver Don't Fret en PlayStation Store"
       },
       "affiliate": null,
       "review": null,
-      "tag": "Expansión",
+      "tag": null,
       "badge": {
         "class": "hype hype-mid",
         "text": "Interesante"
       },
-      "priority": 60,
+      "priority": 55,
       "source": {
-        "url": "https://steamcommunity.com/app/2958130/announcements",
+        "url": "https://dontfretgame.com/",
         "official": true,
-        "host": "steamcommunity.com",
-        "checkedAt": "2026-12-01",
+        "host": "dontfretgame.com",
+        "checkedAt": "2026-12-08",
         "evidence": {
-          "title": "Jurassic World Evolution 3: Sanctuary Expansion",
+          "title": "Don't Fret",
           "releaseDate": "2026-12-08",
           "platforms": [
             "ps5",
             "xbox",
-            "pc"
+            "pc",
+            "switch"
           ]
         }
       },
       "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=JBfwHgGESNg"
+      "trailer": "https://www.youtube.com/watch?v=lj2z4bGKfRI"
     },
     {
       "id": "guns-of-eschaton",
@@ -6167,56 +6225,54 @@
       "trailer": "https://www.youtube.com/watch?v=s0Oy3C-9bXE"
     },
     {
-      "id": "dont-fret",
-      "title": "Don't Fret",
-      "headingHtml": "Don't Fret",
+      "id": "jurassic-world-evolution-3-sanctuary-expansion",
+      "title": "Jurassic World Evolution 3: Sanctuary Expansion",
+      "headingHtml": "Jurassic World Evolution 3: Sanctuary Expansion",
       "date": "2026-12-08",
       "platformKeys": [
         "ps5",
         "xbox",
-        "pc",
-        "switch"
+        "pc"
       ],
-      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2",
+      "platformsHtml": "PS5 · Xbox Series X|S · PC",
       "image": {
-        "src": "https://dontfretgame.com/wp-content/plugins/dont-fret-site-suite/assets/main-capsule.webp",
-        "alt": "Don't Fret",
+        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5354250/header.jpg",
+        "alt": "Jurassic World Evolution 3: Sanctuary Expansion",
         "className": "",
         "gridArt": "",
         "poster": "",
         "legacy": false
       },
       "store": {
-        "url": "https://store.playstation.com/en-au/concept/10019201",
-        "title": "Ver en PlayStation Store",
-        "ariaLabel": "Ver Don't Fret en PlayStation Store"
+        "url": "https://store.steampowered.com/app/5354250/Jurassic_World_Evolution_3_Sanctuary_Expansion/",
+        "title": "Wishlist en Steam",
+        "ariaLabel": "Añadir Jurassic World Evolution 3: Sanctuary Expansion a la lista de deseados en Steam"
       },
       "affiliate": null,
       "review": null,
-      "tag": null,
+      "tag": "Expansión",
       "badge": {
         "class": "hype hype-mid",
         "text": "Interesante"
       },
-      "priority": 55,
+      "priority": 60,
       "source": {
-        "url": "https://dontfretgame.com/",
+        "url": "https://steamcommunity.com/app/2958130/announcements",
         "official": true,
-        "host": "dontfretgame.com",
-        "checkedAt": "2026-12-08",
+        "host": "steamcommunity.com",
+        "checkedAt": "2026-12-01",
         "evidence": {
-          "title": "Don't Fret",
+          "title": "Jurassic World Evolution 3: Sanctuary Expansion",
           "releaseDate": "2026-12-08",
           "platforms": [
             "ps5",
             "xbox",
-            "pc",
-            "switch"
+            "pc"
           ]
         }
       },
       "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=lj2z4bGKfRI"
+      "trailer": "https://www.youtube.com/watch?v=JBfwHgGESNg"
     },
     {
       "id": "palia-switch-2",
@@ -6269,62 +6325,6 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=Un6HhryRlzc"
-    },
-    {
-      "id": "ancestors-the-humankind-odyssey-current-gen",
-      "title": "Ancestors: The Humankind Odyssey",
-      "headingHtml": "Ancestors: The Humankind Odyssey <span class=\"tag-dlc\">Nueva plataforma</span>",
-      "date": "2026-12-08",
-      "platformKeys": [
-        "ps5",
-        "xbox",
-        "switch"
-      ],
-      "platformsHtml": "PS5 · Xbox Series X|S · Switch 2",
-      "image": {
-        "provider": "rawg",
-        "query": "Ancestors: The Humankind Odyssey",
-        "src": "https://media.rawg.io/media/games/3ac/3acc7d1846c7c8206fdbc01fd8f2de54.jpg",
-        "alt": "Ancestors: The Humankind Odyssey para PS5, Xbox Series X|S y Nintendo Switch 2",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false,
-        "rawgId": 274760,
-        "rawgSlug": "ancestors-the-humankind-odyssey",
-        "rawgPage": "https://rawg.io/games/ancestors-the-humankind-odyssey",
-        "rawgImageType": "background"
-      },
-      "store": {
-        "url": "https://panachedigitalgames.com/en/blog/ancestors-en/new-features-and-updates-coming-to-ancestors/",
-        "title": "Ver ficha oficial",
-        "ariaLabel": "Ver la ficha oficial de Ancestors: The Humankind Odyssey"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": "Nueva plataforma",
-      "badge": {
-        "class": "hype hype-mid",
-        "text": "Interesante"
-      },
-      "priority": 55,
-      "source": {
-        "url": "https://panachedigitalgames.com/en/blog/ancestors-en/new-features-and-updates-coming-to-ancestors/",
-        "official": true,
-        "host": "panachedigitalgames.com",
-        "checkedAt": "2026-12-08",
-        "evidence": {
-          "title": "Ancestors: The Humankind Odyssey",
-          "releaseDate": "2026-12-08",
-          "platforms": [
-            "ps5",
-            "xbox",
-            "switch"
-          ]
-        }
-      },
-      "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=GMOBxxTEZWQ"
     },
     {
       "id": "there-are-no-ghosts-at-the-grand-game-preview",
@@ -6687,56 +6687,6 @@
       "trailer": "https://www.youtube.com/watch?v=HdbINn5ciIs"
     },
     {
-      "id": "yooka-laylee-and-the-impossible-lair-definitive-edition",
-      "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
-      "headingHtml": "Yooka-Laylee and the Impossible Lair: Definitive Edition <span class=\"tag-dlc\">Edición</span>",
-      "date": "2026-12-15",
-      "platformKeys": [
-        "ps5",
-        "pc",
-        "switch"
-      ],
-      "platformsHtml": "PS5 · PC · Switch 2",
-      "image": {
-        "src": "https://www.playtonicgames.com/app/uploads/2026/11/Yooka-Laylee-IL-10-scaled.jpg",
-        "alt": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false
-      },
-      "store": {
-        "url": "https://www.playtonicgames.com/",
-        "title": "Ver ficha oficial",
-        "ariaLabel": "Ver la ficha oficial de Yooka-Laylee and the Impossible Lair: Definitive Edition"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": "Edición",
-      "badge": {
-        "class": "hype hype-mid",
-        "text": "Interesante"
-      },
-      "priority": 55,
-      "source": {
-        "url": "https://www.playtonicgames.com/",
-        "official": true,
-        "host": "www.playtonicgames.com",
-        "checkedAt": "2026-11-26",
-        "evidence": {
-          "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
-          "releaseDate": "2026-12-15",
-          "platforms": [
-            "ps5",
-            "pc",
-            "switch"
-          ]
-        }
-      },
-      "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=bMUMhk3fP4g"
-    },
-    {
       "id": "sanitarium-enhanced",
       "title": "Sanitarium Enhanced",
       "headingHtml": "Sanitarium Enhanced <span class=\"tag-dlc\">Remaster</span>",
@@ -6793,6 +6743,56 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=LZBrSuQNEBU"
+    },
+    {
+      "id": "yooka-laylee-and-the-impossible-lair-definitive-edition",
+      "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+      "headingHtml": "Yooka-Laylee and the Impossible Lair: Definitive Edition <span class=\"tag-dlc\">Edición</span>",
+      "date": "2026-12-15",
+      "platformKeys": [
+        "ps5",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · PC · Switch 2",
+      "image": {
+        "src": "https://www.playtonicgames.com/app/uploads/2026/11/Yooka-Laylee-IL-10-scaled.jpg",
+        "alt": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.playtonicgames.com/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Yooka-Laylee and the Impossible Lair: Definitive Edition"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Edición",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 55,
+      "source": {
+        "url": "https://www.playtonicgames.com/",
+        "official": true,
+        "host": "www.playtonicgames.com",
+        "checkedAt": "2026-11-26",
+        "evidence": {
+          "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+          "releaseDate": "2026-12-15",
+          "platforms": [
+            "ps5",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=bMUMhk3fP4g"
     },
     {
       "id": "nioh-3-bloody-insurrection",
@@ -9097,5 +9097,5 @@
       "trailer": "https://www.youtube.com/watch?v=xDTTmhk7ME4"
     }
   ],
-  "renderState": "04c75dabd907"
+  "renderState": "0dce95d7a78d"
 }

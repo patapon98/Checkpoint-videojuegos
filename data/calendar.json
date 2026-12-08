@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "region": "España y Europa",
   "settings": {
     "archiveMonths": 1,
@@ -6109,6 +6109,222 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=JBfwHgGESNg"
+    },
+    {
+      "id": "guns-of-eschaton",
+      "title": "Guns of Eschaton",
+      "headingHtml": "Guns of Eschaton",
+      "date": "2026-12-08",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC",
+      "image": {
+        "provider": "rawg",
+        "query": "Guns of Eschaton",
+        "src": "https://media.rawg.io/media/games/b03/b03195ee349fdfe45e12a0352adb3162.jpg",
+        "alt": "Guns of Eschaton",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 1018409,
+        "rawgSlug": "guns-of-eschaton",
+        "rawgPage": "https://rawg.io/games/guns-of-eschaton",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://store.playstation.com/en-us/product/UB0874-PPSA31608_00-0159496427397455/",
+        "title": "Ver en PlayStation Store",
+        "ariaLabel": "Ver Guns of Eschaton en PlayStation Store"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://www.gamespress.com/en-US/No-Rest-No-Peace-Guns-of-Eschaton-Launches-December-8-2026",
+        "official": true,
+        "host": "www.gamespress.com",
+        "checkedAt": "2026-12-08",
+        "evidence": {
+          "title": "Guns of Eschaton",
+          "releaseDate": "2026-12-08",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=s0Oy3C-9bXE"
+    },
+    {
+      "id": "dont-fret",
+      "title": "Don't Fret",
+      "headingHtml": "Don't Fret",
+      "date": "2026-12-08",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2",
+      "image": {
+        "src": "https://dontfretgame.com/wp-content/plugins/dont-fret-site-suite/assets/main-capsule.webp",
+        "alt": "Don't Fret",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.playstation.com/en-au/concept/10019201",
+        "title": "Ver en PlayStation Store",
+        "ariaLabel": "Ver Don't Fret en PlayStation Store"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 55,
+      "source": {
+        "url": "https://dontfretgame.com/",
+        "official": true,
+        "host": "dontfretgame.com",
+        "checkedAt": "2026-12-08",
+        "evidence": {
+          "title": "Don't Fret",
+          "releaseDate": "2026-12-08",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=lj2z4bGKfRI"
+    },
+    {
+      "id": "palia-switch-2",
+      "title": "Palia",
+      "headingHtml": "Palia <span class=\"tag-dlc\">Nueva plataforma</span>",
+      "date": "2026-12-08",
+      "platformKeys": [
+        "switch"
+      ],
+      "platformsHtml": "Switch 2",
+      "image": {
+        "provider": "rawg",
+        "query": "Palia",
+        "src": "https://media.rawg.io/media/games/30a/30a0519b83acc48ac2068705d0cc7b38.jpg",
+        "alt": "Palia para Nintendo Switch 2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 966216,
+        "rawgSlug": "palia",
+        "rawgPage": "https://rawg.io/games/palia",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Palia-3256989.html",
+        "title": "Ver en Nintendo eShop",
+        "ariaLabel": "Ver Palia para Nintendo Switch 2 en Nintendo eShop"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Nueva plataforma",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://www.palia.com/news/palia-path-winters-echo",
+        "official": true,
+        "host": "www.palia.com",
+        "checkedAt": "2026-12-08",
+        "evidence": {
+          "title": "Palia",
+          "releaseDate": "2026-12-08",
+          "platforms": [
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=Un6HhryRlzc"
+    },
+    {
+      "id": "ancestors-the-humankind-odyssey-current-gen",
+      "title": "Ancestors: The Humankind Odyssey",
+      "headingHtml": "Ancestors: The Humankind Odyssey <span class=\"tag-dlc\">Nueva plataforma</span>",
+      "date": "2026-12-08",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · Switch 2",
+      "image": {
+        "provider": "rawg",
+        "query": "Ancestors: The Humankind Odyssey",
+        "src": "https://media.rawg.io/media/games/3ac/3acc7d1846c7c8206fdbc01fd8f2de54.jpg",
+        "alt": "Ancestors: The Humankind Odyssey para PS5, Xbox Series X|S y Nintendo Switch 2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 274760,
+        "rawgSlug": "ancestors-the-humankind-odyssey",
+        "rawgPage": "https://rawg.io/games/ancestors-the-humankind-odyssey",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://panachedigitalgames.com/en/blog/ancestors-en/new-features-and-updates-coming-to-ancestors/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Ancestors: The Humankind Odyssey"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Nueva plataforma",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 55,
+      "source": {
+        "url": "https://panachedigitalgames.com/en/blog/ancestors-en/new-features-and-updates-coming-to-ancestors/",
+        "official": true,
+        "host": "panachedigitalgames.com",
+        "checkedAt": "2026-12-08",
+        "evidence": {
+          "title": "Ancestors: The Humankind Odyssey",
+          "releaseDate": "2026-12-08",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=GMOBxxTEZWQ"
     },
     {
       "id": "there-are-no-ghosts-at-the-grand-game-preview",

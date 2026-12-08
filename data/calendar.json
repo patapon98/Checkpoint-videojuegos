@@ -6124,12 +6124,16 @@
       "image": {
         "provider": "rawg",
         "query": "Guns of Eschaton",
-        "src": "https://static.wixstatic.com/media/87ce2e_ed1fb3a8f9364c229fcb9ae723d00e48~mv2.gif/v1/fill/w_400,h_233,al_c/87ce2e_ed1fb3a8f9364c229fcb9ae723d00e48~mv2.gif",
+        "src": "https://media.rawg.io/media/games/b03/b03195ee349fdfe45e12a0352adb3162.jpg",
         "alt": "Guns of Eschaton",
         "className": "",
         "gridArt": "",
         "poster": "",
-        "legacy": false
+        "legacy": false,
+        "rawgId": 1018409,
+        "rawgSlug": "guns-of-eschaton",
+        "rawgPage": "https://rawg.io/games/guns-of-eschaton",
+        "rawgImageType": "background"
       },
       "store": {
         "url": "https://store.playstation.com/en-us/product/UB0874-PPSA31608_00-0159496427397455/",
@@ -6175,8 +6179,6 @@
       ],
       "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2",
       "image": {
-        "provider": "rawg",
-        "query": "Don't Fret",
         "src": "https://dontfretgame.com/wp-content/plugins/dont-fret-site-suite/assets/main-capsule.webp",
         "alt": "Don't Fret",
         "className": "",
@@ -6228,12 +6230,16 @@
       "image": {
         "provider": "rawg",
         "query": "Palia",
-        "src": "https://images.ctfassets.net/qyr5bjm559gz/1CLqcBzj1pvKjqiFqWTZEt/afb0daffcb53a79e7d63a33960f483f1/Winter26_Roadmap_Full.jpg",
+        "src": "https://media.rawg.io/media/games/30a/30a0519b83acc48ac2068705d0cc7b38.jpg",
         "alt": "Palia para Nintendo Switch 2",
         "className": "",
         "gridArt": "",
         "poster": "",
-        "legacy": false
+        "legacy": false,
+        "rawgId": 966216,
+        "rawgSlug": "palia",
+        "rawgPage": "https://rawg.io/games/palia",
+        "rawgImageType": "background"
       },
       "store": {
         "url": "https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch-2/Palia-3256989.html",
@@ -6278,12 +6284,16 @@
       "image": {
         "provider": "rawg",
         "query": "Ancestors: The Humankind Odyssey",
-        "src": "https://panachedigitalgames.com/wp-content/uploads/2026/10/4K_TribeIntimidate_Savanah_PhotoMode_Ancestors_03-scaled.jpg",
+        "src": "https://media.rawg.io/media/games/3ac/3acc7d1846c7c8206fdbc01fd8f2de54.jpg",
         "alt": "Ancestors: The Humankind Odyssey para PS5, Xbox Series X|S y Nintendo Switch 2",
         "className": "",
         "gridArt": "",
         "poster": "",
-        "legacy": false
+        "legacy": false,
+        "rawgId": 274760,
+        "rawgSlug": "ancestors-the-humankind-odyssey",
+        "rawgPage": "https://rawg.io/games/ancestors-the-humankind-odyssey",
+        "rawgImageType": "background"
       },
       "store": {
         "url": "https://panachedigitalgames.com/en/blog/ancestors-en/new-features-and-updates-coming-to-ancestors/",

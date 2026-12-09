@@ -6434,12 +6434,16 @@
       "image": {
         "provider": "rawg",
         "query": "Riders Republic",
-        "src": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/1evzX7BqvAWTq3QG0L9xwG/b6025fe52d8a63ff1fa8775441f0680d/RR_5thAnniversary_Keyart.jpg",
+        "src": "https://media.rawg.io/media/games/7b7/7b7f740c7f21ca6028cfc420c3f79a76.jpg",
         "alt": "Riders Republic para Nintendo Switch 2",
         "className": "",
         "gridArt": "",
         "poster": "",
-        "legacy": false
+        "legacy": false,
+        "rawgId": 490752,
+        "rawgSlug": "riders-republic",
+        "rawgPage": "https://rawg.io/games/riders-republic",
+        "rawgImageType": "background"
       },
       "store": {
         "url": "https://www.nintendo.com/us/store/products/riders-republic-switch-2/",
@@ -6899,12 +6903,16 @@
       "image": {
         "provider": "rawg",
         "query": "The Precinct",
-        "src": "https://kwalee-strapi-live.s3.us-west-2.amazonaws.com/Frame_1000006565_795210971b.png",
+        "src": "https://media.rawg.io/media/games/5c4/5c45b0255e1bc2b89c44b114278a6891.jpg",
         "alt": "The Precinct para Nintendo Switch 2",
         "className": "",
         "gridArt": "",
         "poster": "",
-        "legacy": false
+        "legacy": false,
+        "rawgId": 962017,
+        "rawgSlug": "the-precinct",
+        "rawgPage": "https://rawg.io/games/the-precinct",
+        "rawgImageType": "background"
       },
       "store": {
         "url": "https://www.kwalee.com/gaming/the-precinct",
@@ -7052,8 +7060,6 @@
       ],
       "platformsHtml": "PS5 · Xbox Series X|S · Switch 2",
       "image": {
-        "provider": "rawg",
-        "query": "Storyteller: Special Edition",
         "src": "https://cdn.sanity.io/images/ahd04aec/production/6908ec8132c9bded1ad1bc37e4861a1e352e7b16-1920x1080.webp?auto=format&fit=max&w=3400",
         "alt": "Storyteller: Special Edition para PS5, Xbox Series X|S y Nintendo Switch 2",
         "className": "",
@@ -9203,8 +9209,6 @@
       ],
       "platformsHtml": "PS5 · PS4 · PC · Switch 2 · Switch",
       "image": {
-        "provider": "rawg",
-        "query": "Corpse Party II: Darkness Distortion",
         "src": "https://marvelousgames.com/web/uploads/Corpse-Party-II-logo-image.jpg",
         "alt": "Corpse Party II: Darkness Distortion para PS5, PS4, PC, Nintendo Switch 2 y Nintendo Switch",
         "className": "",

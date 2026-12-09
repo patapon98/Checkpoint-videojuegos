@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "region": "España y Europa",
   "settings": {
     "archiveMonths": 1,
@@ -6373,6 +6373,104 @@
       "trailer": "https://www.youtube.com/watch?v=X-r01cJB8gE"
     },
     {
+      "id": "professor-layton-and-the-new-world-of-steam",
+      "title": "Professor Layton and the New World of Steam",
+      "headingHtml": "Professor Layton and the New World of Steam",
+      "date": "2026-12-09",
+      "platformKeys": [
+        "ps5",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · PC · Switch 2 · Switch",
+      "image": {
+        "src": "https://www.layton.jp/jouki/assets/img/secret/wallpaper/wallpaper_a_1920x1080.jpg",
+        "alt": "Professor Layton and the New World of Steam",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.layton.jp/jouki/en/",
+        "title": "Ver web oficial",
+        "ariaLabel": "Ver la ficha oficial de Professor Layton and the New World of Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://www.nintendo.com/es-es/Noticias/2026/Diciembre/Proximos-juegos-Diciembre-de-2026-3255475.html",
+        "official": true,
+        "host": "www.nintendo.com",
+        "checkedAt": "2026-12-09",
+        "evidence": {
+          "title": "Professor Layton and the New World of Steam",
+          "releaseDate": "2026-12-09",
+          "platforms": [
+            "ps5",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=A-a6mUiRaP4"
+    },
+    {
+      "id": "riders-republic-switch-2",
+      "title": "Riders Republic",
+      "headingHtml": "Riders Republic <span class=\"tag-dlc\">Nueva plataforma</span>",
+      "date": "2026-12-09",
+      "platformKeys": [
+        "switch"
+      ],
+      "platformsHtml": "Switch 2",
+      "image": {
+        "provider": "rawg",
+        "query": "Riders Republic",
+        "src": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/1evzX7BqvAWTq3QG0L9xwG/b6025fe52d8a63ff1fa8775441f0680d/RR_5thAnniversary_Keyart.jpg",
+        "alt": "Riders Republic para Nintendo Switch 2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.nintendo.com/us/store/products/riders-republic-switch-2/",
+        "title": "Ver en Nintendo eShop",
+        "ariaLabel": "Ver Riders Republic para Nintendo Switch 2 en Nintendo eShop"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Nueva plataforma",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://news.ubisoft.com/en-us/article/7g0kbRirX5WXZFJrDHx186/riders-republic-coming-to-nintendo-switch-2-hosts-free-weekend-premieres-henri-pfr-ingame-concert-and-more-to-celebrate-5th-anniversary",
+        "official": true,
+        "host": "news.ubisoft.com",
+        "checkedAt": "2026-12-09",
+        "evidence": {
+          "title": "Riders Republic",
+          "releaseDate": "2026-12-09",
+          "platforms": [
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=jVJoNF8RRqE"
+    },
+    {
       "id": "attack-on-titan-3",
       "title": "Attack on Titan 3",
       "headingHtml": "Attack on Titan 3",
@@ -6423,56 +6521,6 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=bdYFIXnI2pc"
-    },
-    {
-      "id": "professor-layton-and-the-new-world-of-steam",
-      "title": "Professor Layton and the New World of Steam",
-      "headingHtml": "Professor Layton and the New World of Steam",
-      "date": "2026-12-10",
-      "platformKeys": [
-        "ps5",
-        "pc",
-        "switch"
-      ],
-      "platformsHtml": "PS5 · PC · Switch 2 · Switch",
-      "image": {
-        "src": "https://www.layton.jp/jouki/assets/img/secret/wallpaper/wallpaper_a_1920x1080.jpg",
-        "alt": "Professor Layton and the New World of Steam",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false
-      },
-      "store": {
-        "url": "https://www.layton.jp/jouki/en/",
-        "title": "Ver web oficial",
-        "ariaLabel": "Ver la ficha oficial de Professor Layton and the New World of Steam"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": null,
-      "badge": {
-        "class": "hype hype-high",
-        "text": "Hype alto"
-      },
-      "priority": 70,
-      "source": {
-        "url": "https://www.layton.jp/jouki/en/",
-        "official": true,
-        "host": "www.layton.jp",
-        "checkedAt": "2026-09-10",
-        "evidence": {
-          "title": "Professor Layton and the New World of Steam",
-          "releaseDate": "2026-12-10",
-          "platforms": [
-            "ps5",
-            "pc",
-            "switch"
-          ]
-        }
-      },
-      "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=A-a6mUiRaP4"
     },
     {
       "id": "stage-tour",
@@ -6840,6 +6888,54 @@
       "trailer": "https://www.youtube.com/watch?v=ra04S_JrvwY"
     },
     {
+      "id": "the-precinct-switch-2",
+      "title": "The Precinct",
+      "headingHtml": "The Precinct <span class=\"tag-dlc\">Nueva plataforma</span>",
+      "date": "2026-12-17",
+      "platformKeys": [
+        "switch"
+      ],
+      "platformsHtml": "Switch 2",
+      "image": {
+        "provider": "rawg",
+        "query": "The Precinct",
+        "src": "https://kwalee-strapi-live.s3.us-west-2.amazonaws.com/Frame_1000006565_795210971b.png",
+        "alt": "The Precinct para Nintendo Switch 2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.kwalee.com/gaming/the-precinct",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de The Precinct"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Nueva plataforma",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://www.youtube.com/watch?v=hYylNmX6Di8",
+        "official": true,
+        "host": "www.youtube.com",
+        "checkedAt": "2026-12-09",
+        "evidence": {
+          "title": "The Precinct",
+          "releaseDate": "2026-12-17",
+          "platforms": [
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=hYylNmX6Di8"
+    },
+    {
       "id": "danganronpa-2x2",
       "title": "Danganronpa 2x2",
       "headingHtml": "Danganronpa 2x2",
@@ -6943,6 +7039,58 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=V2hUMKyOGxY"
+    },
+    {
+      "id": "storyteller-special-edition",
+      "title": "Storyteller: Special Edition",
+      "headingHtml": "Storyteller: Special Edition <span class=\"tag-dlc\">Edición</span>",
+      "date": "2027-01-20",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · Switch 2",
+      "image": {
+        "provider": "rawg",
+        "query": "Storyteller: Special Edition",
+        "src": "https://cdn.sanity.io/images/ahd04aec/production/6908ec8132c9bded1ad1bc37e4861a1e352e7b16-1920x1080.webp?auto=format&fit=max&w=3400",
+        "alt": "Storyteller: Special Edition para PS5, Xbox Series X|S y Nintendo Switch 2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://annapurnainteractive.com/games/storyteller",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Storyteller: Special Edition"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Edición",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 55,
+      "source": {
+        "url": "https://www.youtube.com/watch?v=TYyjIu6wuEw",
+        "official": true,
+        "host": "www.youtube.com",
+        "checkedAt": "2026-12-09",
+        "evidence": {
+          "title": "Storyteller: Special Edition",
+          "releaseDate": "2027-01-20",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=TYyjIu6wuEw"
     },
     {
       "id": "arizona-sunshine-remake",
@@ -9041,6 +9189,60 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=5u_MY4zleaI"
+    },
+    {
+      "id": "corpse-party-ii-darkness-distortion",
+      "title": "Corpse Party II: Darkness Distortion",
+      "headingHtml": "Corpse Party II: Darkness Distortion",
+      "date": "2027-07-22",
+      "platformKeys": [
+        "ps5",
+        "ps4",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · PS4 · PC · Switch 2 · Switch",
+      "image": {
+        "provider": "rawg",
+        "query": "Corpse Party II: Darkness Distortion",
+        "src": "https://marvelousgames.com/web/uploads/Corpse-Party-II-logo-image.jpg",
+        "alt": "Corpse Party II: Darkness Distortion para PS5, PS4, PC, Nintendo Switch 2 y Nintendo Switch",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://marvelousgames.com/games/corpse-party-ii-darkness-distortion",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Corpse Party II: Darkness Distortion"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://marvelousgames.com/games/corpse-party-ii-darkness-distortion",
+        "official": true,
+        "host": "marvelousgames.com",
+        "checkedAt": "2026-12-09",
+        "evidence": {
+          "title": "Corpse Party II: Darkness Distortion",
+          "releaseDate": "2027-07-22",
+          "platforms": [
+            "ps5",
+            "ps4",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=XFCMUMmxZMU"
     },
     {
       "id": "showa-american-story",

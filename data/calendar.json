@@ -8107,8 +8107,6 @@
       ],
       "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2 · Switch",
       "image": {
-        "provider": "rawg",
-        "query": "Demi and the Fractured Dream",
         "src": "https://cdn.sanity.io/images/ahd04aec/production/0aa9da2bb032fb30d8dd86040514468cd9e58132-3840x2160.jpg?auto=format&fit=max&w=3400",
         "alt": "Demi and the Fractured Dream para PS5, Xbox Series X|S, PC, Nintendo Switch 2 y Nintendo Switch",
         "className": "",
@@ -9114,12 +9112,16 @@
       "image": {
         "provider": "rawg",
         "query": "Pony Island 2: Panda Circus",
-        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2017940/header.jpg",
+        "src": "https://media.rawg.io/media/screenshots/efa/efa4f91331940b078b8bca6e7f4a471b.jpg",
         "alt": "Pony Island 2: Panda Circus para PC",
         "className": "",
         "gridArt": "",
         "poster": "",
-        "legacy": false
+        "legacy": false,
+        "rawgId": 973397,
+        "rawgSlug": "pony-island-2-panda-circus",
+        "rawgPage": "https://rawg.io/games/pony-island-2-panda-circus",
+        "rawgImageType": "background"
       },
       "store": {
         "url": "https://store.steampowered.com/app/2017940/",

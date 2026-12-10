@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "region": "España y Europa",
   "settings": {
     "archiveMonths": 1,
@@ -8095,6 +8095,58 @@
       "trailer": "https://www.youtube.com/watch?v=oWd7ez7Lmto"
     },
     {
+      "id": "demi-and-the-fractured-dream",
+      "title": "Demi and the Fractured Dream",
+      "headingHtml": "Demi and the Fractured Dream",
+      "date": "2027-02-11",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2 · Switch",
+      "image": {
+        "src": "https://cdn.sanity.io/images/ahd04aec/production/0aa9da2bb032fb30d8dd86040514468cd9e58132-3840x2160.jpg?auto=format&fit=max&w=3400",
+        "alt": "Demi and the Fractured Dream para PS5, Xbox Series X|S, PC, Nintendo Switch 2 y Nintendo Switch",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://annapurnainteractive.com/games/demi-and-the-fractured-dream",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Demi and the Fractured Dream"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://annapurnainteractive.com/games/demi-and-the-fractured-dream",
+        "official": true,
+        "host": "annapurnainteractive.com",
+        "checkedAt": "2026-12-10",
+        "evidence": {
+          "title": "Demi and the Fractured Dream",
+          "releaseDate": "2027-02-11",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=J_iXIwW5hoE"
+    },
+    {
       "id": "tomb-raider-legacy-of-atlantis",
       "title": "Tomb Raider: Legacy of Atlantis",
       "headingHtml": "Tomb Raider: Legacy of Atlantis",
@@ -9047,6 +9099,58 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=0oNm_yt4h7s"
+    },
+    {
+      "id": "pony-island-2-panda-circus",
+      "title": "Pony Island 2: Panda Circus",
+      "headingHtml": "Pony Island 2: Panda Circus",
+      "date": "2027-04-27",
+      "platformKeys": [
+        "pc"
+      ],
+      "platformsHtml": "PC (Windows)",
+      "image": {
+        "provider": "rawg",
+        "query": "Pony Island 2: Panda Circus",
+        "src": "https://media.rawg.io/media/screenshots/efa/efa4f91331940b078b8bca6e7f4a471b.jpg",
+        "alt": "Pony Island 2: Panda Circus para PC",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 973397,
+        "rawgSlug": "pony-island-2-panda-circus",
+        "rawgPage": "https://rawg.io/games/pony-island-2-panda-circus",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/2017940/",
+        "title": "Wishlist en Steam",
+        "ariaLabel": "Añadir Pony Island 2: Panda Circus a la lista de deseados en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://www.pony-island.com/press-kit",
+        "official": true,
+        "host": "www.pony-island.com",
+        "checkedAt": "2026-12-10",
+        "evidence": {
+          "title": "Pony Island 2: Panda Circus",
+          "releaseDate": "2027-04-27",
+          "platforms": [
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=1YlDxPSQMaU"
     },
     {
       "id": "the-eminence-in-shadow-phantom-echoes",

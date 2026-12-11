@@ -8210,12 +8210,16 @@
       "image": {
         "provider": "rawg",
         "query": "Witchfire",
-        "src": "https://www.theastronauts.com/wordpress/wp-content/uploads/2026/12/Release-Date-Header.jpg",
+        "src": "https://media.rawg.io/media/games/bd0/bd0e96314c71b5b0d192f23c8e8ab07e.jpg",
         "alt": "Witchfire para PC",
         "className": "",
         "gridArt": "",
         "poster": "",
-        "legacy": false
+        "legacy": false,
+        "rawgId": 50739,
+        "rawgSlug": "witchfire",
+        "rawgPage": "https://rawg.io/games/witchfire",
+        "rawgImageType": "background"
       },
       "store": {
         "url": "https://store.steampowered.com/app/3156770/Witchfire/",
@@ -8654,12 +8658,16 @@
       "image": {
         "provider": "rawg",
         "query": "Windblown",
-        "src": "https://windblown.cloud/Hg156Vq3U3Tq/img/masterArt.jpg",
+        "src": "https://media.rawg.io/media/screenshots/475/4754999490eff781e58ade4a50c04213.jpg",
         "alt": "Windblown para PC",
         "className": "",
         "gridArt": "",
         "poster": "",
-        "legacy": false
+        "legacy": false,
+        "rawgId": 973386,
+        "rawgSlug": "windblown",
+        "rawgPage": "https://rawg.io/games/windblown",
+        "rawgImageType": "background"
       },
       "store": {
         "url": "https://store.steampowered.com/app/1911610/Windblown/",
@@ -8908,8 +8916,6 @@
       ],
       "platformsHtml": "PC",
       "image": {
-        "provider": "rawg",
-        "query": "HUMANKIND™ 2",
         "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2581850/header.jpg",
         "alt": "HUMANKIND™ 2 para PC",
         "className": "",
@@ -9008,8 +9014,6 @@
       ],
       "platformsHtml": "Switch 2 (exclusivo)",
       "image": {
-        "provider": "rawg",
-        "query": "The Duskbloods",
         "src": "https://www.theduskbloods.jp/resources/images/common/ogp/ogp_image.png",
         "alt": "The Duskbloods para Nintendo Switch 2",
         "className": "",
@@ -9061,12 +9065,16 @@
       "image": {
         "provider": "rawg",
         "query": "Resident Evil Requiem: Echoes of Spencer",
-        "src": "https://www.residentevil.com/requiem/assets/images/share.jpg",
+        "src": "https://media.rawg.io/media/screenshots/728/728fef0e568fca184a90d0a0215eb109.jpeg",
         "alt": "Resident Evil Requiem: Echoes of Spencer",
         "className": "",
         "gridArt": "",
         "poster": "",
-        "legacy": false
+        "legacy": false,
+        "rawgId": 1021183,
+        "rawgSlug": "resident-evil-requiem-echoes-of-spencer",
+        "rawgPage": "https://rawg.io/games/resident-evil-requiem-echoes-of-spencer",
+        "rawgImageType": "background"
       },
       "store": {
         "url": "https://www.residentevil.com/requiem/en-us/eos/",
@@ -9113,8 +9121,6 @@
       ],
       "platformsHtml": "Xbox Series X|S · PC · PS5 · Switch 2",
       "image": {
-        "provider": "rawg",
-        "query": "Spyro: A Realm Beyond",
         "src": "https://www.spyrothedragon.com/content/dam/atvi/spyro/sarb/meta/Meta_A-Realm-Beyond.png",
         "alt": "Spyro: A Realm Beyond",
         "className": "",
@@ -9474,8 +9480,6 @@
       ],
       "platformsHtml": "PC · PS5 · Xbox Series X|S",
       "image": {
-        "provider": "rawg",
-        "query": "Lords of the Fallen II",
         "src": "https://lotf2-space.lon1.cdn.digitaloceanspaces.com/51f51a9af9e11fe0ef1e35734945d215.png",
         "alt": "Lords of the Fallen II",
         "className": "",
@@ -9674,8 +9678,6 @@
       ],
       "platformsHtml": "PS5 · Xbox Series X|S · PC",
       "image": {
-        "provider": "rawg",
-        "query": "Back 4 Blood 2",
         "src": "https://www.back4blood2.com/app/immutable/assets/News_WBCleaner_1_1920x1080.BJP7rs7Q.jpg",
         "alt": "Back 4 Blood 2",
         "className": "",

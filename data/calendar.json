@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "region": "España y Europa",
   "settings": {
     "archiveMonths": 1,
@@ -8180,13 +8180,75 @@
       },
       "priority": 70,
       "source": {
-        "url": "https://store.steampowered.com/app/3558670/",
-        "official": false,
-        "host": "store.steampowered.com",
-        "checkedAt": null
+        "url": "https://www.tombraider.com/news/video-games/pre-orders-are-open-for-tomb-raider-legacy-of-atlantis",
+        "official": true,
+        "host": "www.tombraider.com",
+        "checkedAt": "2026-12-11",
+        "evidence": {
+          "title": "Tomb Raider: Legacy of Atlantis",
+          "releaseDate": "2027-02-12",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "switch",
+            "pc"
+          ]
+        }
       },
-      "legacy": true,
+      "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=fn1EREGsdFg"
+    },
+    {
+      "id": "witchfire",
+      "title": "Witchfire",
+      "headingHtml": "Witchfire",
+      "date": "2027-02-16",
+      "platformKeys": [
+        "pc"
+      ],
+      "platformsHtml": "PC",
+      "image": {
+        "provider": "rawg",
+        "query": "Witchfire",
+        "src": "https://media.rawg.io/media/games/bd0/bd0e96314c71b5b0d192f23c8e8ab07e.jpg",
+        "alt": "Witchfire para PC",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 50739,
+        "rawgSlug": "witchfire",
+        "rawgPage": "https://rawg.io/games/witchfire",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/3156770/Witchfire/",
+        "title": "Ver en Steam",
+        "ariaLabel": "Ver Witchfire en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://www.theastronauts.com/2026/12/witchfire-1-0-release-date-trailer-tga-2026/",
+        "official": true,
+        "host": "www.theastronauts.com",
+        "checkedAt": "2026-12-11",
+        "evidence": {
+          "title": "Witchfire",
+          "releaseDate": "2027-02-16",
+          "platforms": [
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=TPX_zvZ497s"
     },
     {
       "id": "persona-4-revival",
@@ -8585,6 +8647,58 @@
       "trailer": "https://www.youtube.com/watch?v=o0PrjF7u8ow"
     },
     {
+      "id": "windblown",
+      "title": "Windblown",
+      "headingHtml": "Windblown",
+      "date": "2027-03-04",
+      "platformKeys": [
+        "pc"
+      ],
+      "platformsHtml": "PC",
+      "image": {
+        "provider": "rawg",
+        "query": "Windblown",
+        "src": "https://media.rawg.io/media/screenshots/475/4754999490eff781e58ade4a50c04213.jpg",
+        "alt": "Windblown para PC",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 973386,
+        "rawgSlug": "windblown",
+        "rawgPage": "https://rawg.io/games/windblown",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/1911610/Windblown/",
+        "title": "Ver en Steam",
+        "ariaLabel": "Ver Windblown en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://store.steampowered.com/app/1911610/Windblown/",
+        "official": true,
+        "host": "store.steampowered.com",
+        "checkedAt": "2026-12-11",
+        "evidence": {
+          "title": "Windblown",
+          "releaseDate": "2027-03-04",
+          "platforms": [
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=lt4V2Qfu6IA"
+    },
+    {
       "id": "gundam-rogue-orbit",
       "title": "GUNDAM ROGUE ORBIT",
       "headingHtml": "GUNDAM ROGUE ORBIT",
@@ -8793,6 +8907,52 @@
       "trailer": "https://www.youtube.com/watch?v=NY58OBiBdEY"
     },
     {
+      "id": "humankind-2",
+      "title": "HUMANKIND™ 2",
+      "headingHtml": "HUMANKIND™ 2",
+      "date": "2027-03-16",
+      "platformKeys": [
+        "pc"
+      ],
+      "platformsHtml": "PC",
+      "image": {
+        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2581850/header.jpg",
+        "alt": "HUMANKIND™ 2 para PC",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/2581850/HUMANKIND_2/",
+        "title": "Wishlist en Steam",
+        "ariaLabel": "Añadir HUMANKIND™ 2 a la lista de deseados en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://store.steampowered.com/app/2581850/HUMANKIND_2/",
+        "official": true,
+        "host": "store.steampowered.com",
+        "checkedAt": "2026-12-11",
+        "evidence": {
+          "title": "HUMANKIND™ 2",
+          "releaseDate": "2027-03-16",
+          "platforms": [
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=pL9kMiI0X4M"
+    },
+    {
       "id": "007-first-light-switch-2",
       "title": "007 First Light",
       "headingHtml": "007 First Light <span class=\"tag-dlc\">Nueva plataforma</span>",
@@ -8843,6 +9003,162 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=Jom-jxUEqJg"
+    },
+    {
+      "id": "the-duskbloods",
+      "title": "The Duskbloods",
+      "headingHtml": "The Duskbloods",
+      "date": "2027-03-18",
+      "platformKeys": [
+        "switch"
+      ],
+      "platformsHtml": "Switch 2 (exclusivo)",
+      "image": {
+        "src": "https://www.theduskbloods.jp/resources/images/common/ogp/ogp_image.png",
+        "alt": "The Duskbloods para Nintendo Switch 2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.theduskbloods.jp/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de The Duskbloods"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://www.theduskbloods.jp/",
+        "official": true,
+        "host": "www.theduskbloods.jp",
+        "checkedAt": "2026-12-11",
+        "evidence": {
+          "title": "The Duskbloods",
+          "releaseDate": "2027-03-18",
+          "platforms": [
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=020HBXwwFeo"
+    },
+    {
+      "id": "resident-evil-requiem-echoes-of-spencer",
+      "title": "Resident Evil Requiem: Echoes of Spencer",
+      "headingHtml": "Resident Evil Requiem: Echoes of Spencer <span class=\"tag-dlc\">Expansión</span>",
+      "date": "2027-03-19",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2",
+      "image": {
+        "provider": "rawg",
+        "query": "Resident Evil Requiem: Echoes of Spencer",
+        "src": "https://media.rawg.io/media/screenshots/728/728fef0e568fca184a90d0a0215eb109.jpeg",
+        "alt": "Resident Evil Requiem: Echoes of Spencer",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 1021183,
+        "rawgSlug": "resident-evil-requiem-echoes-of-spencer",
+        "rawgPage": "https://rawg.io/games/resident-evil-requiem-echoes-of-spencer",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://www.residentevil.com/requiem/en-us/eos/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Resident Evil Requiem: Echoes of Spencer"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Expansión",
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://www.residentevil.com/requiem/en-us/eos/",
+        "official": true,
+        "host": "www.residentevil.com",
+        "checkedAt": "2026-12-11",
+        "evidence": {
+          "title": "Resident Evil Requiem: Echoes of Spencer",
+          "releaseDate": "2027-03-19",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://youtu.be/vaRgPK7ZuRs"
+    },
+    {
+      "id": "spyro-a-realm-beyond",
+      "title": "Spyro: A Realm Beyond",
+      "headingHtml": "Spyro: A Realm Beyond",
+      "date": "2027-04-02",
+      "platformKeys": [
+        "xbox",
+        "pc",
+        "ps5",
+        "switch"
+      ],
+      "platformsHtml": "Xbox Series X|S · PC · PS5 · Switch 2",
+      "image": {
+        "src": "https://www.spyrothedragon.com/content/dam/atvi/spyro/sarb/meta/Meta_A-Realm-Beyond.png",
+        "alt": "Spyro: A Realm Beyond",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.spyrothedragon.com/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Spyro: A Realm Beyond"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://www.spyrothedragon.com/",
+        "official": true,
+        "host": "www.spyrothedragon.com",
+        "checkedAt": "2026-12-11",
+        "evidence": {
+          "title": "Spyro: A Realm Beyond",
+          "releaseDate": "2027-04-02",
+          "platforms": [
+            "xbox",
+            "pc",
+            "ps5",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=b1KnVnosMNc"
     },
     {
       "id": "exodus",
@@ -9153,6 +9469,56 @@
       "trailer": "https://www.youtube.com/watch?v=1YlDxPSQMaU"
     },
     {
+      "id": "lords-of-the-fallen-ii",
+      "title": "Lords of the Fallen II",
+      "headingHtml": "Lords of the Fallen II",
+      "date": "2027-04-29",
+      "platformKeys": [
+        "pc",
+        "ps5",
+        "xbox"
+      ],
+      "platformsHtml": "PC · PS5 · Xbox Series X|S",
+      "image": {
+        "src": "https://lotf2-space.lon1.cdn.digitaloceanspaces.com/51f51a9af9e11fe0ef1e35734945d215.png",
+        "alt": "Lords of the Fallen II",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.lordsofthefallen.com/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Lords of the Fallen II"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://www.youtube.com/watch?v=32YMEyH5jls",
+        "official": true,
+        "host": "www.youtube.com",
+        "checkedAt": "2026-12-11",
+        "evidence": {
+          "title": "Lords of the Fallen II",
+          "releaseDate": "2027-04-29",
+          "platforms": [
+            "pc",
+            "ps5",
+            "xbox"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=32YMEyH5jls"
+    },
+    {
       "id": "the-eminence-in-shadow-phantom-echoes",
       "title": "The Eminence in Shadow: Phantom Echoes",
       "headingHtml": "The Eminence in Shadow: Phantom Echoes",
@@ -9299,6 +9665,56 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=5u_MY4zleaI"
+    },
+    {
+      "id": "back-4-blood-2",
+      "title": "Back 4 Blood 2",
+      "headingHtml": "Back 4 Blood 2",
+      "date": "2027-05-27",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC",
+      "image": {
+        "src": "https://www.back4blood2.com/app/immutable/assets/News_WBCleaner_1_1920x1080.BJP7rs7Q.jpg",
+        "alt": "Back 4 Blood 2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.back4blood2.com/news/welcome-back/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Back 4 Blood 2"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://www.back4blood2.com/news/welcome-back/",
+        "official": true,
+        "host": "www.back4blood2.com",
+        "checkedAt": "2026-12-11",
+        "evidence": {
+          "title": "Back 4 Blood 2",
+          "releaseDate": "2027-05-27",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=6zyK43jFHAw"
     },
     {
       "id": "corpse-party-ii-darkness-distortion",

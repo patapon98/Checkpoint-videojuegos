@@ -9417,58 +9417,6 @@
       "trailer": "https://www.youtube.com/watch?v=0oNm_yt4h7s"
     },
     {
-      "id": "pony-island-2-panda-circus",
-      "title": "Pony Island 2: Panda Circus",
-      "headingHtml": "Pony Island 2: Panda Circus",
-      "date": "2027-04-27",
-      "platformKeys": [
-        "pc"
-      ],
-      "platformsHtml": "PC (Windows)",
-      "image": {
-        "provider": "rawg",
-        "query": "Pony Island 2: Panda Circus",
-        "src": "https://media.rawg.io/media/screenshots/efa/efa4f91331940b078b8bca6e7f4a471b.jpg",
-        "alt": "Pony Island 2: Panda Circus para PC",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false,
-        "rawgId": 973397,
-        "rawgSlug": "pony-island-2-panda-circus",
-        "rawgPage": "https://rawg.io/games/pony-island-2-panda-circus",
-        "rawgImageType": "background"
-      },
-      "store": {
-        "url": "https://store.steampowered.com/app/2017940/",
-        "title": "Wishlist en Steam",
-        "ariaLabel": "Añadir Pony Island 2: Panda Circus a la lista de deseados en Steam"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": null,
-      "badge": {
-        "class": "hype hype-mid",
-        "text": "Interesante"
-      },
-      "priority": 60,
-      "source": {
-        "url": "https://www.pony-island.com/press-kit",
-        "official": true,
-        "host": "www.pony-island.com",
-        "checkedAt": "2026-12-10",
-        "evidence": {
-          "title": "Pony Island 2: Panda Circus",
-          "releaseDate": "2027-04-27",
-          "platforms": [
-            "pc"
-          ]
-        }
-      },
-      "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=1YlDxPSQMaU"
-    },
-    {
       "id": "injustice-3",
       "title": "Injustice 3",
       "headingHtml": "Injustice 3",
@@ -9519,6 +9467,58 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
+    },
+    {
+      "id": "pony-island-2-panda-circus",
+      "title": "Pony Island 2: Panda Circus",
+      "headingHtml": "Pony Island 2: Panda Circus",
+      "date": "2027-04-27",
+      "platformKeys": [
+        "pc"
+      ],
+      "platformsHtml": "PC (Windows)",
+      "image": {
+        "provider": "rawg",
+        "query": "Pony Island 2: Panda Circus",
+        "src": "https://media.rawg.io/media/screenshots/efa/efa4f91331940b078b8bca6e7f4a471b.jpg",
+        "alt": "Pony Island 2: Panda Circus para PC",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 973397,
+        "rawgSlug": "pony-island-2-panda-circus",
+        "rawgPage": "https://rawg.io/games/pony-island-2-panda-circus",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/2017940/",
+        "title": "Wishlist en Steam",
+        "ariaLabel": "Añadir Pony Island 2: Panda Circus a la lista de deseados en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://www.pony-island.com/press-kit",
+        "official": true,
+        "host": "www.pony-island.com",
+        "checkedAt": "2026-12-10",
+        "evidence": {
+          "title": "Pony Island 2: Panda Circus",
+          "releaseDate": "2027-04-27",
+          "platforms": [
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=1YlDxPSQMaU"
     },
     {
       "id": "lords-of-the-fallen-ii",
@@ -9875,5 +9875,5 @@
       "trailer": "https://www.youtube.com/watch?v=xDTTmhk7ME4"
     }
   ],
-  "renderState": "547bc794df50"
+  "renderState": "10912e8e1d7f"
 }

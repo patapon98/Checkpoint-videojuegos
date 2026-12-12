@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "region": "España y Europa",
   "settings": {
     "archiveMonths": 1,
@@ -9467,6 +9467,60 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=1YlDxPSQMaU"
+    },
+    {
+      "id": "injustice-3",
+      "title": "Injustice 3",
+      "headingHtml": "Injustice 3",
+      "date": "2027-04-27",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2",
+      "image": {
+        "provider": "rawg",
+        "query": "Injustice 3",
+        "src": "https://cdn1.epicgames.com/spt-assets/a4f6a244bcd2447ba31abace85015848/tricycle-1fmyr.jpg",
+        "alt": "Injustice 3 para PS5, Xbox Series X|S, PC y Nintendo Switch 2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.epicgames.com/p/injustice-3-9d6390",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Injustice 3"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://dcgamessupport.wbgames.com/hc/en-us/articles/58477974642835-Injustice-3-Frequently-Asked-Questions",
+        "official": true,
+        "host": "dcgamessupport.wbgames.com",
+        "checkedAt": "2026-12-12",
+        "evidence": {
+          "title": "Injustice 3",
+          "releaseDate": "2027-04-27",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=RIhLqlL8yV8"
     },
     {
       "id": "lords-of-the-fallen-ii",

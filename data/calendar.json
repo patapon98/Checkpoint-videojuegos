@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "region": "España y Europa",
   "settings": {
     "archiveMonths": 1,
@@ -6737,6 +6737,56 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=HdbINn5ciIs"
+    },
+    {
+      "id": "frostpunk-2-the-surge",
+      "title": "Frostpunk 2: The Surge",
+      "headingHtml": "Frostpunk 2: The Surge <span class=\"tag-dlc\">Expansión</span>",
+      "date": "2026-12-14",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC",
+      "image": {
+        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4124760/d1675cb3d6d8baed9e6909612effaf3a3dae42e6/header.jpg?t=1796911729",
+        "alt": "Frostpunk 2: The Surge para PS5, Xbox Series X|S y PC",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/4124760/Frostpunk_2_The_Surge/",
+        "title": "Ver en Steam",
+        "ariaLabel": "Ver Frostpunk 2: The Surge en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Expansión",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://www.gamespress.com/es/The-Surge-Frostpunk-2s-Third-Expansion-Arrives-December-14th",
+        "official": true,
+        "host": "www.gamespress.com",
+        "checkedAt": "2026-12-14",
+        "evidence": {
+          "title": "Frostpunk 2: The Surge",
+          "releaseDate": "2026-12-14",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=QW_7oiMLM6o"
     },
     {
       "id": "sanitarium-enhanced",

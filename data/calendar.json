@@ -6689,56 +6689,6 @@
       "trailer": "https://www.youtube.com/watch?v=BwYNNQJO-AE"
     },
     {
-      "id": "silver-palace",
-      "title": "Silver Palace",
-      "headingHtml": "Silver Palace",
-      "date": "2026-12-14",
-      "platformKeys": [
-        "ps5",
-        "pc"
-      ],
-      "platformsHtml": "PS5 · PC · iOS · Android",
-      "image": {
-        "src": "https://mma.prnasia.com/media2/2684901/KV_EN.jpg?p=publish",
-        "alt": "Silver Palace",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false
-      },
-      "store": {
-        "url": "https://silverpalace.elementagames.com/en-us",
-        "title": "Ver la web oficial",
-        "ariaLabel": "Ver la web oficial de Silver Palace"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": null,
-      "badge": {
-        "class": "hype hype-high",
-        "text": "Hype alto"
-      },
-      "priority": 70,
-      "source": {
-        "url": "https://www.gamespress.com/en-US/Silver-Palace-Sets-Global-Launch-Date-for-December-14-2026",
-        "official": true,
-        "host": "www.gamespress.com",
-        "checkedAt": "2026-11-01",
-        "evidence": {
-          "title": "Silver Palace",
-          "releaseDate": "2026-12-14",
-          "platforms": [
-            "ps5",
-            "pc",
-            "ios",
-            "android"
-          ]
-        }
-      },
-      "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=HdbINn5ciIs"
-    },
-    {
       "id": "frostpunk-2-the-surge",
       "title": "Frostpunk 2: The Surge",
       "headingHtml": "Frostpunk 2: The Surge <span class=\"tag-dlc\">Expansión</span>",
@@ -6787,6 +6737,56 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=QW_7oiMLM6o"
+    },
+    {
+      "id": "silver-palace",
+      "title": "Silver Palace",
+      "headingHtml": "Silver Palace",
+      "date": "2026-12-14",
+      "platformKeys": [
+        "ps5",
+        "pc"
+      ],
+      "platformsHtml": "PS5 · PC · iOS · Android",
+      "image": {
+        "src": "https://mma.prnasia.com/media2/2684901/KV_EN.jpg?p=publish",
+        "alt": "Silver Palace",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://silverpalace.elementagames.com/en-us",
+        "title": "Ver la web oficial",
+        "ariaLabel": "Ver la web oficial de Silver Palace"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://www.gamespress.com/en-US/Silver-Palace-Sets-Global-Launch-Date-for-December-14-2026",
+        "official": true,
+        "host": "www.gamespress.com",
+        "checkedAt": "2026-11-01",
+        "evidence": {
+          "title": "Silver Palace",
+          "releaseDate": "2026-12-14",
+          "platforms": [
+            "ps5",
+            "pc",
+            "ios",
+            "android"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=HdbINn5ciIs"
     },
     {
       "id": "sanitarium-enhanced",
@@ -9925,5 +9925,5 @@
       "trailer": "https://www.youtube.com/watch?v=xDTTmhk7ME4"
     }
   ],
-  "renderState": "36d84357b0dd"
+  "renderState": "e08ee5c1d666"
 }

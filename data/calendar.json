@@ -6789,6 +6789,52 @@
       "trailer": "https://www.youtube.com/watch?v=HdbINn5ciIs"
     },
     {
+      "id": "commandos-origins-deluxe-edition-switch-2",
+      "title": "Commandos: Origins – Deluxe Edition",
+      "headingHtml": "Commandos: Origins – Deluxe Edition <span class=\"tag-dlc\">Nueva plataforma</span>",
+      "date": "2026-12-15",
+      "platformKeys": [
+        "switch"
+      ],
+      "platformsHtml": "Switch 2",
+      "image": {
+        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1479730/header.jpg",
+        "alt": "Commandos: Origins – Deluxe Edition para Nintendo Switch 2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://kalypsomedia.co.jp/commandos-origins/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Commandos: Origins – Deluxe Edition"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Nueva plataforma",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://de.linkedin.com/company/kalypso-media-group-gmbh",
+        "official": true,
+        "host": "de.linkedin.com",
+        "checkedAt": "2026-12-15",
+        "evidence": {
+          "title": "Commandos: Origins – Deluxe Edition",
+          "releaseDate": "2026-12-15",
+          "platforms": [
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=RclUbfguvqs"
+    },
+    {
       "id": "sanitarium-enhanced",
       "title": "Sanitarium Enhanced",
       "headingHtml": "Sanitarium Enhanced <span class=\"tag-dlc\">Remaster</span>",
@@ -6895,52 +6941,6 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=bMUMhk3fP4g"
-    },
-    {
-      "id": "commandos-origins-deluxe-edition-switch-2",
-      "title": "Commandos: Origins – Deluxe Edition",
-      "headingHtml": "Commandos: Origins – Deluxe Edition <span class=\"tag-dlc\">Nueva plataforma</span>",
-      "date": "2026-12-15",
-      "platformKeys": [
-        "switch"
-      ],
-      "platformsHtml": "Switch 2",
-      "image": {
-        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1479730/header.jpg",
-        "alt": "Commandos: Origins – Deluxe Edition para Nintendo Switch 2",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false
-      },
-      "store": {
-        "url": "https://kalypsomedia.co.jp/commandos-origins/",
-        "title": "Ver ficha oficial",
-        "ariaLabel": "Ver la ficha oficial de Commandos: Origins – Deluxe Edition"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": "Nueva plataforma",
-      "badge": {
-        "class": "hype hype-mid",
-        "text": "Interesante"
-      },
-      "priority": 60,
-      "source": {
-        "url": "https://de.linkedin.com/company/kalypso-media-group-gmbh",
-        "official": true,
-        "host": "de.linkedin.com",
-        "checkedAt": "2026-12-15",
-        "evidence": {
-          "title": "Commandos: Origins – Deluxe Edition",
-          "releaseDate": "2026-12-15",
-          "platforms": [
-            "switch"
-          ]
-        }
-      },
-      "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=RclUbfguvqs"
     },
     {
       "id": "nioh-3-bloody-insurrection",
@@ -9971,5 +9971,5 @@
       "trailer": "https://www.youtube.com/watch?v=xDTTmhk7ME4"
     }
   ],
-  "renderState": "e08ee5c1d666"
+  "renderState": "d38b5e17fa5d"
 }

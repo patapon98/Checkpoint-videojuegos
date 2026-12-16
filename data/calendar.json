@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "region": "España y Europa",
   "settings": {
     "archiveMonths": 1,
@@ -8849,6 +8849,54 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=GhvI403SgeI"
+    },
+    {
+      "id": "aliens-fireteam-elite-2-switch-2",
+      "title": "Aliens: Fireteam Elite 2",
+      "headingHtml": "Aliens: Fireteam Elite 2 <span class=\"tag-dlc\">Nueva plataforma</span>",
+      "date": "2027-03-09",
+      "platformKeys": [
+        "switch"
+      ],
+      "platformsHtml": "Switch 2",
+      "image": {
+        "provider": "rawg",
+        "query": "Aliens: Fireteam Elite 2",
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3448650/9b3d808b5a39c572dc13ced8024e8085bd306805/header.jpg?t=1786644343",
+        "alt": "Aliens: Fireteam Elite 2 para Nintendo Switch 2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.daybreakgames.com/press/afe2/article/dbg-afe2-physicaleditions",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Aliens: Fireteam Elite 2 para Nintendo Switch 2"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Nueva plataforma",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://www.daybreakgames.com/press/afe2/article/dbg-afe2-physicaleditions",
+        "official": true,
+        "host": "www.daybreakgames.com",
+        "checkedAt": "2026-12-16",
+        "evidence": {
+          "title": "Aliens: Fireteam Elite 2",
+          "releaseDate": "2027-03-09",
+          "platforms": [
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=DeUd-mxmeZQ"
     },
     {
       "id": "shadow-of-the-road",

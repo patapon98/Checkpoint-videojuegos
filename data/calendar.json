@@ -9565,6 +9565,60 @@
       "trailer": "https://www.youtube.com/watch?v=0oNm_yt4h7s"
     },
     {
+      "id": "mega-man-dual-override",
+      "title": "Mega Man: Dual Override",
+      "headingHtml": "Mega Man: Dual Override",
+      "date": "2027-04-23",
+      "platformKeys": [
+        "ps5",
+        "ps4",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · PS4 · Xbox Series X|S · Xbox One · PC · Switch 2 · Switch",
+      "image": {
+        "src": "https://blog.playstation.com/tachyon/2026/12/d9e35bc9edc89fbdda6ff483a1324025b01bfed1-scaled.jpg?crop_strategy=smart&resize=1088%2C612",
+        "alt": "Mega Man y Proto Man en Mega Man: Dual Override",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.capcom-games.com/megaman/do/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Mega Man: Dual Override"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://www.youtube.com/watch?v=AUZSv1OItPs",
+        "official": true,
+        "host": "www.youtube.com",
+        "checkedAt": "2026-12-17",
+        "evidence": {
+          "title": "Mega Man: Dual Override",
+          "releaseDate": "2027-04-23",
+          "platforms": [
+            "ps5",
+            "ps4",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=AUZSv1OItPs"
+    },
+    {
       "id": "injustice-3",
       "title": "Injustice 3",
       "headingHtml": "Injustice 3",

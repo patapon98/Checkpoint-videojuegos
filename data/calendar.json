@@ -9,7 +9,8 @@
       "halo-campaign-evolved",
       "beast-of-reincarnation",
       "resonance-a-plague-tale-legacy",
-      "star-wars-zero-company"
+      "star-wars-zero-company",
+      "stranger-than-heaven"
     ],
     "allowedPlatforms": [
       "ps5",
@@ -7143,6 +7144,62 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=V2hUMKyOGxY"
+    },
+    {
+      "id": "stranger-than-heaven",
+      "title": "STRANGER THAN HEAVEN",
+      "headingHtml": "STRANGER THAN HEAVEN",
+      "date": "2027-01-15",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC",
+      "image": {
+        "provider": "rawg",
+        "query": "STRANGER THAN HEAVEN",
+        "src": "https://media.rawg.io/media/games/d81/d813ab759628d14efa6754e7664ca317.jpg",
+        "alt": "Reparto de STRANGER THAN HEAVEN encabezado por Makoto Daito",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 1018094,
+        "rawgSlug": "stranger-than-heaven",
+        "rawgPage": "https://rawg.io/games/stranger-than-heaven",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://stranger-than-heaven.com/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de STRANGER THAN HEAVEN"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://sega.co.jp/en/release/260608_3.html",
+        "official": true,
+        "host": "sega.co.jp",
+        "checkedAt": "2026-12-18",
+        "evidence": {
+          "title": "STRANGER THAN HEAVEN",
+          "releaseDate": "2027-01-15",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=9gUxK1KtAGM"
     },
     {
       "id": "storyteller-special-edition",

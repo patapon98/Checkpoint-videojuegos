@@ -8300,6 +8300,54 @@
       "trailer": "https://www.youtube.com/watch?v=J_iXIwW5hoE"
     },
     {
+      "id": "company-of-heroes-definitive-edition",
+      "title": "Company of Heroes – Definitive Edition",
+      "headingHtml": "Company of Heroes – Definitive Edition <span class=\"tag-dlc\">Edición</span>",
+      "date": "2027-02-11",
+      "platformKeys": [
+        "pc"
+      ],
+      "platformsHtml": "PC",
+      "image": {
+        "provider": "rawg",
+        "query": "Company of Heroes – Definitive Edition",
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4691270/header.jpg",
+        "alt": "Company of Heroes – Definitive Edition para PC",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/4691270/Company_of_Heroes__Definitive_Edition/",
+        "title": "Wishlist en Steam",
+        "ariaLabel": "Añadir Company of Heroes – Definitive Edition a la lista de deseados en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Edición",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://store.steampowered.com/news/app/4691270/view/693154906269286932",
+        "official": true,
+        "host": "store.steampowered.com",
+        "checkedAt": "2026-12-18",
+        "evidence": {
+          "title": "Company of Heroes – Definitive Edition",
+          "releaseDate": "2027-02-11",
+          "platforms": [
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=7YjvPhj-YOY"
+    },
+    {
       "id": "tomb-raider-legacy-of-atlantis",
       "title": "Tomb Raider: Legacy of Atlantis",
       "headingHtml": "Tomb Raider: Legacy of Atlantis",
@@ -9312,6 +9360,58 @@
       },
       "legacy": false,
       "trailer": "https://youtu.be/vaRgPK7ZuRs"
+    },
+    {
+      "id": "gungrave-gore-blood-heat",
+      "title": "GUNGRAVE G.O.R.E: BLOOD HEAT",
+      "headingHtml": "GUNGRAVE G.O.R.E: BLOOD HEAT <span class=\"tag-dlc\">Remake</span>",
+      "date": "2027-03-25",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC",
+      "image": {
+        "provider": "rawg",
+        "query": "GUNGRAVE G.O.R.E: BLOOD HEAT",
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4039300/header.jpg",
+        "alt": "GUNGRAVE G.O.R.E: BLOOD HEAT para PS5, Xbox Series X|S y PC",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/4039300/GUNGRAVE_GORE_BLOOD_HEAT/",
+        "title": "Wishlist en Steam",
+        "ariaLabel": "Añadir GUNGRAVE G.O.R.E: BLOOD HEAT a la lista de deseados en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Remake",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://twitter.com/StudioIGGYMOB/status/2133458258040127776",
+        "official": true,
+        "host": "twitter.com",
+        "checkedAt": "2026-12-18",
+        "evidence": {
+          "title": "GUNGRAVE G.O.R.E: BLOOD HEAT",
+          "releaseDate": "2027-03-25",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=5oWC99EJfC0"
     },
     {
       "id": "spyro-a-realm-beyond",

@@ -7159,12 +7159,16 @@
       "image": {
         "provider": "rawg",
         "query": "STRANGER THAN HEAVEN",
-        "src": "https://sega.co.jp/en/release/images/260608_3/260507_5_01.jpg",
+        "src": "https://media.rawg.io/media/games/d81/d813ab759628d14efa6754e7664ca317.jpg",
         "alt": "Reparto de STRANGER THAN HEAVEN encabezado por Makoto Daito",
         "className": "",
         "gridArt": "",
         "poster": "",
-        "legacy": false
+        "legacy": false,
+        "rawgId": 1018094,
+        "rawgSlug": "stranger-than-heaven",
+        "rawgPage": "https://rawg.io/games/stranger-than-heaven",
+        "rawgImageType": "background"
       },
       "store": {
         "url": "https://stranger-than-heaven.com/",

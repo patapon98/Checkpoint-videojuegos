@@ -6,7 +6,7 @@
     "homeLimit": 5,
     "countdownId": "grand-theft-auto-vi",
     "homePinnedIds": [
-      "halo-campaign-evolved",
+      "squadron-42",
       "beast-of-reincarnation",
       "resonance-a-plague-tale-legacy",
       "star-wars-zero-company",
@@ -10122,6 +10122,58 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=6zyK43jFHAw"
+    },
+    {
+      "id": "squadron-42",
+      "title": "Squadron 42",
+      "headingHtml": "Squadron 42",
+      "date": "2027-06-30",
+      "platformKeys": [
+        "pc"
+      ],
+      "platformsHtml": "PC",
+      "image": {
+        "provider": "rawg",
+        "query": "Squadron 42",
+        "src": "https://media.rawg.io/media/games/01d/01d656ee36e299f82f8ee088b7c0788c.jpg",
+        "alt": "Escuadrón de pilotos de Squadron 42",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 972404,
+        "rawgSlug": "squadron-42",
+        "rawgPage": "https://rawg.io/games/squadron-42",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/4045720/Squadron_42/",
+        "title": "Wishlist en Steam",
+        "ariaLabel": "Añadir Squadron 42 a la lista de deseados en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://store.steampowered.com/app/4045720/Squadron_42/",
+        "official": true,
+        "host": "store.steampowered.com",
+        "checkedAt": "2026-12-19",
+        "evidence": {
+          "title": "Squadron 42",
+          "releaseDate": "2027-06-30",
+          "platforms": [
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=D2PJzlonUYw"
     },
     {
       "id": "corpse-party-ii-darkness-distortion",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "region": "España y Europa",
   "settings": {
     "archiveMonths": 1,
@@ -8248,6 +8248,52 @@
       "trailer": "https://www.youtube.com/watch?v=oWd7ez7Lmto"
     },
     {
+      "id": "company-of-heroes-definitive-edition",
+      "title": "Company of Heroes – Definitive Edition",
+      "headingHtml": "Company of Heroes – Definitive Edition <span class=\"tag-dlc\">Edición</span>",
+      "date": "2027-02-11",
+      "platformKeys": [
+        "pc"
+      ],
+      "platformsHtml": "PC",
+      "image": {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4691270/header.jpg",
+        "alt": "Company of Heroes – Definitive Edition para PC",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/4691270/Company_of_Heroes__Definitive_Edition/",
+        "title": "Wishlist en Steam",
+        "ariaLabel": "Añadir Company of Heroes – Definitive Edition a la lista de deseados en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Edición",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://store.steampowered.com/news/app/4691270/view/693154906269286932",
+        "official": true,
+        "host": "store.steampowered.com",
+        "checkedAt": "2026-12-18",
+        "evidence": {
+          "title": "Company of Heroes – Definitive Edition",
+          "releaseDate": "2027-02-11",
+          "platforms": [
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=7YjvPhj-YOY"
+    },
+    {
       "id": "demi-and-the-fractured-dream",
       "title": "Demi and the Fractured Dream",
       "headingHtml": "Demi and the Fractured Dream",
@@ -8298,52 +8344,6 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=J_iXIwW5hoE"
-    },
-    {
-      "id": "company-of-heroes-definitive-edition",
-      "title": "Company of Heroes – Definitive Edition",
-      "headingHtml": "Company of Heroes – Definitive Edition <span class=\"tag-dlc\">Edición</span>",
-      "date": "2027-02-11",
-      "platformKeys": [
-        "pc"
-      ],
-      "platformsHtml": "PC",
-      "image": {
-        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4691270/header.jpg",
-        "alt": "Company of Heroes – Definitive Edition para PC",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false
-      },
-      "store": {
-        "url": "https://store.steampowered.com/app/4691270/Company_of_Heroes__Definitive_Edition/",
-        "title": "Wishlist en Steam",
-        "ariaLabel": "Añadir Company of Heroes – Definitive Edition a la lista de deseados en Steam"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": "Edición",
-      "badge": {
-        "class": "hype hype-mid",
-        "text": "Interesante"
-      },
-      "priority": 60,
-      "source": {
-        "url": "https://store.steampowered.com/news/app/4691270/view/693154906269286932",
-        "official": true,
-        "host": "store.steampowered.com",
-        "checkedAt": "2026-12-18",
-        "evidence": {
-          "title": "Company of Heroes – Definitive Edition",
-          "releaseDate": "2027-02-11",
-          "platforms": [
-            "pc"
-          ]
-        }
-      },
-      "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=7YjvPhj-YOY"
     },
     {
       "id": "tomb-raider-legacy-of-atlantis",
@@ -10230,5 +10230,5 @@
       "trailer": "https://www.youtube.com/watch?v=xDTTmhk7ME4"
     }
   ],
-  "renderState": "3975cde09f33"
+  "renderState": "dbe2921f66e5"
 }

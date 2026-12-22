@@ -7041,6 +7041,56 @@
       "trailer": "https://www.youtube.com/watch?v=hYylNmX6Di8"
     },
     {
+      "id": "where-winds-meet-jiangnan",
+      "title": "Where Winds Meet: Jiangnan",
+      "headingHtml": "Where Winds Meet: Jiangnan <span class=\"tag-dlc\">Expansión</span>",
+      "date": "2026-12-25",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC",
+      "image": {
+        "src": "https://r.res.easebar.com/pic/20261216/72a6a47f-09d2-4ac7-9d85-ada5363d2267.jpg",
+        "alt": "Canales y arquitectura de Jiangnan en Where Winds Meet",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.wherewindsmeetgame.com/news/official/1216devletter.html",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Where Winds Meet: Jiangnan"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Expansión",
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://www.wherewindsmeetgame.com/news/official/1216devletter.html",
+        "official": true,
+        "host": "www.wherewindsmeetgame.com",
+        "checkedAt": "2026-12-22",
+        "evidence": {
+          "title": "Where Winds Meet: Jiangnan",
+          "releaseDate": "2026-12-25",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=QMQZdxwA0AY"
+    },
+    {
       "id": "danganronpa-2x2",
       "title": "Danganronpa 2x2",
       "headingHtml": "Danganronpa 2x2",

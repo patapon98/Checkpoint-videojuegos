@@ -7252,6 +7252,58 @@
       "trailer": "https://www.youtube.com/watch?v=9gUxK1KtAGM"
     },
     {
+      "id": "titan-quest-ii",
+      "title": "Titan Quest II",
+      "headingHtml": "Titan Quest II",
+      "date": "2027-01-19",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC",
+      "image": {
+        "provider": "rawg",
+        "query": "Titan Quest II",
+        "src": "https://thqnordic.com/game-sites/titanquest2/opener_bckgnd.jpg",
+        "alt": "Titan Quest II, héroe frente a criaturas de la mitología griega",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://titanquest2.thqnordic.com/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Titan Quest II"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://thqnordic.com/news/a-special-delivery-from-hermes-titan-quest-ii-launches-january-2027-on-pc-and-consoles",
+        "official": true,
+        "host": "thqnordic.com",
+        "checkedAt": "2026-12-23",
+        "evidence": {
+          "title": "Titan Quest II",
+          "releaseDate": "2027-01-19",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=Qp_vD4Xza8A"
+    },
+    {
       "id": "storyteller-special-edition",
       "title": "Storyteller: Special Edition",
       "headingHtml": "Storyteller: Special Edition <span class=\"tag-dlc\">Edición</span>",
@@ -8946,6 +8998,60 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=lt4V2Qfu6IA"
+    },
+    {
+      "id": "trine-6-together-in-time",
+      "title": "Trine 6: Together in Time",
+      "headingHtml": "Trine 6: Together in Time",
+      "date": "2027-03-04",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2 · Switch",
+      "image": {
+        "provider": "rawg",
+        "query": "Trine 6: Together in Time",
+        "src": "https://www.frozenbyte.com/_astro/trine_6_header_1920x620.C4O7VL-2_AdPQt.webp",
+        "alt": "Los cinco héroes de Trine 6: Together in Time",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.frozenbyte.com/games/trine-6/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Trine 6: Together in Time"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://www.frozenbyte.com/news/2026-05-title-trine-6-together-in-time-coming-september-17-2026/",
+        "official": true,
+        "host": "www.frozenbyte.com",
+        "checkedAt": "2026-12-23",
+        "evidence": {
+          "title": "Trine 6: Together in Time",
+          "releaseDate": "2027-03-04",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=8uYUVMo2FOo"
     },
     {
       "id": "gundam-rogue-orbit",

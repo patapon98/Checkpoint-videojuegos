@@ -7263,8 +7263,6 @@
       ],
       "platformsHtml": "PS5 · Xbox Series X|S · PC",
       "image": {
-        "provider": "rawg",
-        "query": "Titan Quest II",
         "src": "https://thqnordic.com/game-sites/titanquest2/opener_bckgnd.jpg",
         "alt": "Titan Quest II, héroe frente a criaturas de la mitología griega",
         "className": "",
@@ -9014,12 +9012,16 @@
       "image": {
         "provider": "rawg",
         "query": "Trine 6: Together in Time",
-        "src": "https://www.frozenbyte.com/_astro/trine_6_header_1920x620.C4O7VL-2_AdPQt.webp",
+        "src": "https://media.rawg.io/media/screenshots/a1f/a1f4f1730429302fa1a4c674737b1644.jpg",
         "alt": "Los cinco héroes de Trine 6: Together in Time",
         "className": "",
         "gridArt": "",
         "poster": "",
-        "legacy": false
+        "legacy": false,
+        "rawgId": 1018106,
+        "rawgSlug": "trine-6-together-in-time",
+        "rawgPage": "https://rawg.io/games/trine-6-together-in-time",
+        "rawgImageType": "background"
       },
       "store": {
         "url": "https://www.frozenbyte.com/games/trine-6/",

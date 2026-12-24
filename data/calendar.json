@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "region": "España y Europa",
   "settings": {
     "archiveMonths": 1,
@@ -8946,58 +8946,6 @@
       "trailer": "https://www.youtube.com/watch?v=o0PrjF7u8ow"
     },
     {
-      "id": "windblown",
-      "title": "Windblown",
-      "headingHtml": "Windblown",
-      "date": "2027-03-04",
-      "platformKeys": [
-        "pc"
-      ],
-      "platformsHtml": "PC",
-      "image": {
-        "provider": "rawg",
-        "query": "Windblown",
-        "src": "https://media.rawg.io/media/screenshots/475/4754999490eff781e58ade4a50c04213.jpg",
-        "alt": "Windblown para PC",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false,
-        "rawgId": 973386,
-        "rawgSlug": "windblown",
-        "rawgPage": "https://rawg.io/games/windblown",
-        "rawgImageType": "background"
-      },
-      "store": {
-        "url": "https://store.steampowered.com/app/1911610/Windblown/",
-        "title": "Ver en Steam",
-        "ariaLabel": "Ver Windblown en Steam"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": null,
-      "badge": {
-        "class": "hype hype-mid",
-        "text": "Interesante"
-      },
-      "priority": 60,
-      "source": {
-        "url": "https://store.steampowered.com/app/1911610/Windblown/",
-        "official": true,
-        "host": "store.steampowered.com",
-        "checkedAt": "2026-12-11",
-        "evidence": {
-          "title": "Windblown",
-          "releaseDate": "2027-03-04",
-          "platforms": [
-            "pc"
-          ]
-        }
-      },
-      "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=lt4V2Qfu6IA"
-    },
-    {
       "id": "trine-6-together-in-time",
       "title": "Trine 6: Together in Time",
       "headingHtml": "Trine 6: Together in Time",
@@ -9054,6 +9002,58 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=8uYUVMo2FOo"
+    },
+    {
+      "id": "windblown",
+      "title": "Windblown",
+      "headingHtml": "Windblown",
+      "date": "2027-03-04",
+      "platformKeys": [
+        "pc"
+      ],
+      "platformsHtml": "PC",
+      "image": {
+        "provider": "rawg",
+        "query": "Windblown",
+        "src": "https://media.rawg.io/media/screenshots/475/4754999490eff781e58ade4a50c04213.jpg",
+        "alt": "Windblown para PC",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 973386,
+        "rawgSlug": "windblown",
+        "rawgPage": "https://rawg.io/games/windblown",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/1911610/Windblown/",
+        "title": "Ver en Steam",
+        "ariaLabel": "Ver Windblown en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://store.steampowered.com/app/1911610/Windblown/",
+        "official": true,
+        "host": "store.steampowered.com",
+        "checkedAt": "2026-12-11",
+        "evidence": {
+          "title": "Windblown",
+          "releaseDate": "2027-03-04",
+          "platforms": [
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=lt4V2Qfu6IA"
     },
     {
       "id": "gundam-rogue-orbit",
@@ -10440,5 +10440,5 @@
       "trailer": "https://www.youtube.com/watch?v=xDTTmhk7ME4"
     }
   ],
-  "renderState": "6c3f43582cac"
+  "renderState": "d2d78ce81533"
 }

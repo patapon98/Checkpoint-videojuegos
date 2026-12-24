@@ -7142,6 +7142,60 @@
       "legacy": false
     },
     {
+      "id": "13z-the-zodiac-trials",
+      "title": "13Z: The Zodiac Trials",
+      "headingHtml": "13Z: The Zodiac Trials",
+      "date": "2027-01-14",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2",
+      "image": {
+        "provider": "rawg",
+        "query": "13Z: The Zodiac Trials",
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2348250/091f6535fe3003030b1fda0cb8cedbcd8b0fd2f1/header.jpg",
+        "alt": "Ilustración promocional de 13Z: The Zodiac Trials",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/2348250/13Z/",
+        "title": "Wishlist en Steam",
+        "ariaLabel": "Añadir 13Z: The Zodiac Trials a la lista de deseados en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 55,
+      "source": {
+        "url": "https://www.gamespress.com/en-GB/13Z-The-Zodiac-Trials-The-Chinese-Zodiac-Is-Opening-a-13th-Seat-as-Awa",
+        "official": true,
+        "host": "www.gamespress.com",
+        "checkedAt": "2026-12-24",
+        "evidence": {
+          "title": "13Z: The Zodiac Trials",
+          "releaseDate": "2027-01-14",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=psa5qr0jyaM"
+    },
+    {
       "id": "ananta",
       "title": "ANANTA",
       "headingHtml": "ANANTA",

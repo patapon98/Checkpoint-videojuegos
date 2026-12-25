@@ -8611,8 +8611,6 @@
       ],
       "platformsHtml": "PC (acceso anticipado)",
       "image": {
-        "provider": "rawg",
-        "query": "Zeverland",
         "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3371050/7ffaeb76a70a95024d9fd1172c878b49cde712fd/header.jpg?t=1798169648",
         "alt": "Ilustración oficial de Zeverland",
         "className": "",

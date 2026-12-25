@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "region": "España y Europa",
   "settings": {
     "archiveMonths": 1,
@@ -7091,57 +7091,6 @@
       "trailer": "https://www.youtube.com/watch?v=QMQZdxwA0AY"
     },
     {
-      "id": "danganronpa-2x2",
-      "title": "Danganronpa 2x2",
-      "headingHtml": "Danganronpa 2x2",
-      "date": "2027-01-14",
-      "platformKeys": [
-        "ps5",
-        "xbox",
-        "pc",
-        "switch"
-      ],
-      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2 · Switch",
-      "image": {
-        "src": "https://www.danganronpa.com/pages/2x2/assets/data/webp/official/spec/package.webp",
-        "alt": "Danganronpa 2x2",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false
-      },
-      "store": {
-        "url": "https://www.danganronpa.com/pages/2x2/en/",
-        "title": "Ver web oficial",
-        "ariaLabel": "Ver la ficha oficial de Danganronpa 2x2"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": null,
-      "badge": {
-        "class": "hype hype-high",
-        "text": "Hype alto"
-      },
-      "priority": 70,
-      "source": {
-        "url": "https://www.danganronpa.com/pages/2x2/en/",
-        "official": true,
-        "host": "www.danganronpa.com",
-        "checkedAt": "2026-09-10",
-        "evidence": {
-          "title": "Danganronpa 2x2",
-          "releaseDate": "2027-01-14",
-          "platforms": [
-            "ps5",
-            "xbox",
-            "pc",
-            "switch"
-          ]
-        }
-      },
-      "legacy": false
-    },
-    {
       "id": "13z-the-zodiac-trials",
       "title": "13Z: The Zodiac Trials",
       "headingHtml": "13Z: The Zodiac Trials",
@@ -7192,6 +7141,57 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=psa5qr0jyaM"
+    },
+    {
+      "id": "danganronpa-2x2",
+      "title": "Danganronpa 2x2",
+      "headingHtml": "Danganronpa 2x2",
+      "date": "2027-01-14",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2 · Switch",
+      "image": {
+        "src": "https://www.danganronpa.com/pages/2x2/assets/data/webp/official/spec/package.webp",
+        "alt": "Danganronpa 2x2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.danganronpa.com/pages/2x2/en/",
+        "title": "Ver web oficial",
+        "ariaLabel": "Ver la ficha oficial de Danganronpa 2x2"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://www.danganronpa.com/pages/2x2/en/",
+        "official": true,
+        "host": "www.danganronpa.com",
+        "checkedAt": "2026-09-10",
+        "evidence": {
+          "title": "Danganronpa 2x2",
+          "releaseDate": "2027-01-14",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false
     },
     {
       "id": "ananta",
@@ -10492,5 +10492,5 @@
       "trailer": "https://www.youtube.com/watch?v=xDTTmhk7ME4"
     }
   ],
-  "renderState": "d2d78ce81533"
+  "renderState": "d1c26a2e2b0d"
 }

@@ -8602,6 +8602,54 @@
       "trailer": "https://www.youtube.com/watch?v=TPX_zvZ497s"
     },
     {
+      "id": "zeverland",
+      "title": "Zeverland",
+      "headingHtml": "Zeverland",
+      "date": "2027-02-17",
+      "platformKeys": [
+        "pc"
+      ],
+      "platformsHtml": "PC (acceso anticipado)",
+      "image": {
+        "provider": "rawg",
+        "query": "Zeverland",
+        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3371050/7ffaeb76a70a95024d9fd1172c878b49cde712fd/header.jpg?t=1798169648",
+        "alt": "Ilustración oficial de Zeverland",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/3371050/Zeverland/",
+        "title": "Wishlist en Steam",
+        "ariaLabel": "Añadir Zeverland a la lista de deseados en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://store.steampowered.com/news/app/3371050/view/764086692771530942",
+        "official": true,
+        "host": "store.steampowered.com",
+        "checkedAt": "2026-12-25",
+        "evidence": {
+          "title": "Zeverland",
+          "releaseDate": "2027-02-17",
+          "platforms": [
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=VPwe3Wn2ghI"
+    },
+    {
       "id": "persona-4-revival",
       "title": "Persona 4 Revival",
       "headingHtml": "Persona 4 Revival",

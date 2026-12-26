@@ -7194,6 +7194,60 @@
       "legacy": false
     },
     {
+      "id": "terranigma",
+      "title": "Terranigma",
+      "headingHtml": "Terranigma <span class=\"tag-dlc\">Remaster</span>",
+      "date": "2027-01-14",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2 · Switch",
+      "image": {
+        "provider": "rawg",
+        "query": "Terranigma",
+        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4193690/63da8fd5fade5c90ce08726099bff431ce4ec351/header.jpg?t=1796812600",
+        "alt": "Ilustración promocional de Terranigma",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/4193690/Terranigma/",
+        "title": "Wishlist en Steam",
+        "ariaLabel": "Añadir Terranigma a la lista de deseados en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Remaster",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://www.gamespress.com/HEAVEN-EARTH-AND-A-PLACE-TO-CALL-HOME-ORIGINAL-COMPOSERS-RETURN-FOR-TE",
+        "official": true,
+        "host": "www.gamespress.com",
+        "checkedAt": "2026-12-26",
+        "evidence": {
+          "title": "Terranigma",
+          "releaseDate": "2027-01-14",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=TyG0oysLGf4"
+    },
+    {
       "id": "ananta",
       "title": "ANANTA",
       "headingHtml": "ANANTA",

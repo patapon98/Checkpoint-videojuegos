@@ -9629,12 +9629,16 @@
       "image": {
         "provider": "rawg",
         "query": "Wandering Sword",
-        "src": "https://www.cloudedleopardent.com/wp/wp-content/uploads/2026/12/WS_Keyvisual_EN_v02-1024x576.jpg",
+        "src": "https://media.rawg.io/media/screenshots/ca1/ca15c167db24c43f7f7aa5751ef5e073.jpg",
         "alt": "Ilustración promocional de Wandering Sword",
         "className": "",
         "gridArt": "",
         "poster": "",
-        "legacy": false
+        "legacy": false,
+        "rawgId": 966453,
+        "rawgSlug": "wandering-sword",
+        "rawgPage": "https://rawg.io/games/wandering-sword",
+        "rawgImageType": "background"
       },
       "store": {
         "url": "https://store.playstation.com/es-es/product/JP5784-PPSA34054_00-WANDERINGSWORD00",

@@ -9616,6 +9616,58 @@
       "trailer": "https://www.youtube.com/watch?v=020HBXwwFeo"
     },
     {
+      "id": "wandering-sword-consolas",
+      "title": "Wandering Sword",
+      "headingHtml": "Wandering Sword <span class=\"tag-dlc\">Nueva plataforma</span>",
+      "date": "2027-03-18",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · Switch 2 · Switch",
+      "image": {
+        "provider": "rawg",
+        "query": "Wandering Sword",
+        "src": "https://www.cloudedleopardent.com/wp/wp-content/uploads/2026/12/WS_Keyvisual_EN_v02-1024x576.jpg",
+        "alt": "Ilustración promocional de Wandering Sword",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.playstation.com/es-es/product/JP5784-PPSA34054_00-WANDERINGSWORD00",
+        "title": "Ver en PlayStation Store",
+        "ariaLabel": "Ver Wandering Sword en PlayStation Store"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Nueva plataforma",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://www.cloudedleopardent.com/en/news/11949/",
+        "official": true,
+        "host": "www.cloudedleopardent.com",
+        "checkedAt": "2026-12-27",
+        "evidence": {
+          "title": "Wandering Sword",
+          "releaseDate": "2027-03-18",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=Xi9x7oYr1xI"
+    },
+    {
       "id": "resident-evil-requiem-echoes-of-spencer",
       "title": "Resident Evil Requiem: Echoes of Spencer",
       "headingHtml": "Resident Evil Requiem: Echoes of Spencer <span class=\"tag-dlc\">Expansión</span>",

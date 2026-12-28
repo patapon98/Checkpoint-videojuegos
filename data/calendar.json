@@ -8458,6 +8458,58 @@
       "trailer": "https://www.youtube.com/watch?v=oWd7ez7Lmto"
     },
     {
+      "id": "outward-2",
+      "title": "Outward 2",
+      "headingHtml": "Outward 2",
+      "date": "2027-02-08",
+      "platformKeys": [
+        "pc"
+      ],
+      "platformsHtml": "PC (acceso anticipado)",
+      "image": {
+        "provider": "rawg",
+        "query": "Outward 2",
+        "src": "https://media.rawg.io/media/screenshots/4f5/4f5af616d4835a604ec324a25d78095d.jpg",
+        "alt": "Imagen oficial de Outward 2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 1011366,
+        "rawgSlug": "outward-2",
+        "rawgPage": "https://rawg.io/games/outward-2",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://www.gog.com/en/game/outward_2",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Outward 2"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 65,
+      "source": {
+        "url": "https://www.ninedotsstudio.com/news/outward-2-new-release-date",
+        "official": true,
+        "host": "www.ninedotsstudio.com",
+        "checkedAt": "2026-12-28",
+        "evidence": {
+          "title": "Outward 2",
+          "releaseDate": "2027-02-08",
+          "platforms": [
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=LhFCP6dPBYA"
+    },
+    {
       "id": "company-of-heroes-definitive-edition",
       "title": "Company of Heroes – Definitive Edition",
       "headingHtml": "Company of Heroes – Definitive Edition <span class=\"tag-dlc\">Edición</span>",
@@ -8554,6 +8606,104 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=J_iXIwW5hoE"
+    },
+    {
+      "id": "lets-build-a-dungeon",
+      "title": "Let's Build a Dungeon",
+      "headingHtml": "Let's Build a Dungeon",
+      "date": "2027-02-11",
+      "platformKeys": [
+        "pc"
+      ],
+      "platformsHtml": "PC (acceso anticipado)",
+      "image": {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2365790/571d930eb0c001f3ddf00b98978e1e2e0f64061a/header.jpg?t=1796896152",
+        "alt": "Imagen oficial de Let's Build a Dungeon",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/2365790/Lets_Build_a_Dungeon/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Let's Build a Dungeon"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 55,
+      "source": {
+        "url": "https://www.gamespress.com/en-US/Game-Dev-Sim-meets-RPG-Builder-Lets-Build-a-Dungeon-Confirms-Release-D",
+        "official": true,
+        "host": "www.gamespress.com",
+        "checkedAt": "2026-12-28",
+        "evidence": {
+          "title": "Let's Build a Dungeon",
+          "releaseDate": "2027-02-11",
+          "platforms": [
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=dzi7qeiiALE"
+    },
+    {
+      "id": "spyder-agent-8",
+      "title": "Spyder: Agent 8",
+      "headingHtml": "Spyder: Agent 8",
+      "date": "2027-02-11",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2 · Switch",
+      "image": {
+        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4265830/b0eeebdf28357dc1ecae1bbe2242e24eea396c6e/header.jpg?t=1793268377",
+        "alt": "Imagen oficial de Spyder: Agent 8",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://pqube.co.uk/games/spyder-agent-8/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Spyder: Agent 8"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 55,
+      "source": {
+        "url": "https://pqube.co.uk/news/spyder-agent-8-launches-11th-february-2027/",
+        "official": true,
+        "host": "pqube.co.uk",
+        "checkedAt": "2026-12-28",
+        "evidence": {
+          "title": "Spyder: Agent 8",
+          "releaseDate": "2027-02-11",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=Gz3bi0YvSR0"
     },
     {
       "id": "tomb-raider-legacy-of-atlantis",
@@ -8660,6 +8810,54 @@
       "trailer": "https://www.youtube.com/watch?v=TPX_zvZ497s"
     },
     {
+      "id": "yu-gi-oh-tag-force-gx",
+      "title": "Yu-Gi-Oh! TAG FORCE GX",
+      "headingHtml": "Yu-Gi-Oh! TAG FORCE GX <span class=\"tag-dlc\">Remake</span>",
+      "date": "2027-02-16",
+      "platformKeys": [
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PC · Switch 2 · Switch",
+      "image": {
+        "src": "https://www.konami.com/games_cms/promo/eu/uploads/tfgx-key_art_1920x1080px-1024x576.jpg",
+        "alt": "Imagen oficial de Yu-Gi-Oh! TAG FORCE GX",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.konami.com/yugioh/tagforcegx/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Yu-Gi-Oh! TAG FORCE GX"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Remake",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 65,
+      "source": {
+        "url": "https://www.konami.com/games/eu/es/topics/19314/",
+        "official": true,
+        "host": "www.konami.com",
+        "checkedAt": "2026-12-28",
+        "evidence": {
+          "title": "Yu-Gi-Oh! TAG FORCE GX",
+          "releaseDate": "2027-02-16",
+          "platforms": [
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=qJ1XPEVA5aM"
+    },
+    {
       "id": "zeverland",
       "title": "Zeverland",
       "headingHtml": "Zeverland",
@@ -8704,6 +8902,54 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=VPwe3Wn2ghI"
+    },
+    {
+      "id": "among-us-story-on-guard",
+      "title": "Among Us Story: On Guard",
+      "headingHtml": "Among Us Story: On Guard",
+      "date": "2027-02-17",
+      "platformKeys": [
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PC · Switch 2 · Switch · iOS · Android",
+      "image": {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842310/f5bf9ac0824fbae657ad87a590f6a1e85c4b02e8/header.jpg?t=1795106732",
+        "alt": "Imagen oficial de Among Us Story: On Guard",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/2842310/Among_Us_Story_On_Guard/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Among Us Story: On Guard"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 65,
+      "source": {
+        "url": "https://www.innersloth.com/among-us-story-on-guard-launches-february-17-2027/amp/",
+        "official": true,
+        "host": "www.innersloth.com",
+        "checkedAt": "2026-12-28",
+        "evidence": {
+          "title": "Among Us Story: On Guard",
+          "releaseDate": "2027-02-17",
+          "platforms": [
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=_8xumZVTJzg"
     },
     {
       "id": "persona-4-revival",
@@ -8892,6 +9138,104 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=F1oeWfFW1Fk"
+    },
+    {
+      "id": "atelier-karia",
+      "title": "Atelier Karia: The Night Kingdom & the Guide of Memories",
+      "headingHtml": "Atelier Karia: The Night Kingdom &amp; the Guide of Memories",
+      "date": "2027-02-25",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2",
+      "image": {
+        "src": "https://atelier.games/karia/assets/img/world_ss01_ww.png",
+        "alt": "Imagen oficial de Atelier Karia: The Night Kingdom & the Guide of Memories",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://atelier.games/karia/uk/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Atelier Karia: The Night Kingdom & the Guide of Memories"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 65,
+      "source": {
+        "url": "https://www.koeitecmoeurope.com/games/atelier-karia-the-night-kingdom-the-guide-of-memories/",
+        "official": true,
+        "host": "www.koeitecmoeurope.com",
+        "checkedAt": "2026-12-28",
+        "evidence": {
+          "title": "Atelier Karia: The Night Kingdom & the Guide of Memories",
+          "releaseDate": "2027-02-25",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=Z_-vajruWOs"
+    },
+    {
+      "id": "ys-viii-lacrimosa-of-dana-switch-2",
+      "title": "Ys VIII: Lacrimosa of DANA",
+      "headingHtml": "Ys VIII: Lacrimosa of DANA <span class=\"tag-dlc\">Nueva plataforma</span>",
+      "date": "2027-02-25",
+      "platformKeys": [
+        "switch"
+      ],
+      "platformsHtml": "Switch 2",
+      "image": {
+        "src": "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cc_lpad%2Cw_1240/b_white/f_auto/q_auto/store/software/switch2/70010000125132/adc1678e3aa487357cc8d545a1345cf0382086ef72575cd661bd779ba5f9215b",
+        "alt": "Imagen oficial de Ys VIII: Lacrimosa of DANA",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Ys-VIII-Lacrimosa-of-DANA-3225402.html",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Ys VIII: Lacrimosa of DANA"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Nueva plataforma",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Ys-VIII-Lacrimosa-of-DANA-3225402.html",
+        "official": true,
+        "host": "www.nintendo.com",
+        "checkedAt": "2026-12-28",
+        "evidence": {
+          "title": "Ys VIII: Lacrimosa of DANA",
+          "releaseDate": "2027-02-25",
+          "platforms": [
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=-Ii8LYe00Fg"
     },
     {
       "id": "state-of-decay-3-early-access",

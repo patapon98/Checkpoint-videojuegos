@@ -7091,6 +7091,58 @@
       "trailer": "https://www.youtube.com/watch?v=QMQZdxwA0AY"
     },
     {
+      "id": "armatus",
+      "title": "Armatus",
+      "headingHtml": "Armatus",
+      "date": "2027-01-07",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2",
+      "image": {
+        "src": "https://fictions.com/media/pages/games/efc87679cc-1786041386/armatus_pdpbackgroundimage-720x.jpg",
+        "alt": "Imagen oficial de Armatus",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://fictions.com/games/armatus",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Armatus"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 65,
+      "source": {
+        "url": "https://www.gamespress.com/Fight-Perish-and-Prevail-in-Armatus-Launch-Trailer",
+        "official": true,
+        "host": "www.gamespress.com",
+        "checkedAt": "2026-12-30",
+        "evidence": {
+          "title": "Armatus",
+          "releaseDate": "2027-01-07",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=7iblWufbAPI"
+    },
+    {
       "id": "13z-the-zodiac-trials",
       "title": "13Z: The Zodiac Trials",
       "headingHtml": "13Z: The Zodiac Trials",
@@ -8088,56 +8140,6 @@
       "trailer": "https://www.youtube.com/watch?v=GA0n6t-iLBw"
     },
     {
-      "id": "warhammer-40000-dark-heresy",
-      "title": "Warhammer 40,000: Dark Heresy",
-      "headingHtml": "Warhammer 40,000: Dark Heresy",
-      "date": "2027-01-28",
-      "platformKeys": [
-        "ps5",
-        "xbox",
-        "pc"
-      ],
-      "platformsHtml": "PS5 · Xbox Series X|S · PC",
-      "image": {
-        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg?t=1794240130",
-        "alt": "Warhammer 40,000: Dark Heresy",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false
-      },
-      "store": {
-        "url": "https://store.steampowered.com/app/3710600/Warhammer_40000_Dark_Heresy/",
-        "title": "Wishlist en Steam",
-        "ariaLabel": "Añadir Warhammer 40,000: Dark Heresy a la lista de deseados en Steam"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": null,
-      "badge": {
-        "class": "hype hype-high",
-        "text": "Hype alto"
-      },
-      "priority": 70,
-      "source": {
-        "url": "https://www.gamespress.com/Warhammer-40000-Dark-Heresy-Launches-on-January-28th-2027",
-        "official": true,
-        "host": "www.gamespress.com",
-        "checkedAt": "2026-11-12",
-        "evidence": {
-          "title": "Warhammer 40,000: Dark Heresy",
-          "releaseDate": "2027-01-28",
-          "platforms": [
-            "ps5",
-            "xbox",
-            "pc"
-          ]
-        }
-      },
-      "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=PKccIqfBskc"
-    },
-    {
       "id": "witchbrook",
       "title": "Witchbrook",
       "headingHtml": "Witchbrook",
@@ -9094,6 +9096,56 @@
       "trailer": "https://www.youtube.com/watch?v=4qHEQ2CyOoA"
     },
     {
+      "id": "warhammer-40000-dark-heresy",
+      "title": "Warhammer 40,000: Dark Heresy",
+      "headingHtml": "Warhammer 40,000: Dark Heresy",
+      "date": "2027-02-25",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC",
+      "image": {
+        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg?t=1794240130",
+        "alt": "Warhammer 40,000: Dark Heresy",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/3710600/Warhammer_40000_Dark_Heresy/",
+        "title": "Wishlist en Steam",
+        "ariaLabel": "Añadir Warhammer 40,000: Dark Heresy a la lista de deseados en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://www.gamespress.com/Warhammer-40000-Dark-Heresy-Launch-Delayed-to-February-25th",
+        "official": true,
+        "host": "www.gamespress.com",
+        "checkedAt": "2026-12-30",
+        "evidence": {
+          "title": "Warhammer 40,000: Dark Heresy",
+          "releaseDate": "2027-02-25",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=PKccIqfBskc"
+    },
+    {
       "id": "atelier-karia",
       "title": "Atelier Karia: The Night Kingdom & the Guide of Memories",
       "headingHtml": "Atelier Karia: The Night Kingdom &amp; the Guide of Memories",
@@ -9556,6 +9608,64 @@
       "trailer": "https://www.youtube.com/watch?v=lt4V2Qfu6IA"
     },
     {
+      "id": "wo-long-2-wings-of-ember",
+      "title": "Wo Long 2: Wings of Ember",
+      "headingHtml": "Wo Long 2: Wings of Ember",
+      "date": "2027-03-04",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2",
+      "image": {
+        "provider": "rawg",
+        "query": "Wo Long 2: Wings of Ember",
+        "src": "https://media.rawg.io/media/screenshots/153/1539bc00fa7b560b2bab7b5c6b8914b5.jpg",
+        "alt": "Imagen oficial de Wo Long 2: Wings of Ember",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 1021532,
+        "rawgSlug": "wo-long-2-wings-of-ember",
+        "rawgPage": "https://rawg.io/games/wo-long-2-wings-of-ember",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://www.koeitecmoeurope.com/games/wo-long-2-wings-of-ember/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Wo Long 2: Wings of Ember"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 80,
+      "source": {
+        "url": "https://www.koeitecmoeurope.com/news/return-to-the-demon-infested-world-of-the-three-kingdoms-in-wo-long-2-wings-of-ember-on-4th-march-2027/",
+        "official": true,
+        "host": "www.koeitecmoeurope.com",
+        "checkedAt": "2026-12-30",
+        "evidence": {
+          "title": "Wo Long 2: Wings of Ember",
+          "releaseDate": "2027-03-04",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=Y1VsiOc-yu0"
+    },
+    {
       "id": "gundam-rogue-orbit",
       "title": "GUNDAM ROGUE ORBIT",
       "headingHtml": "GUNDAM ROGUE ORBIT",
@@ -9662,6 +9772,58 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=DeUd-mxmeZQ"
+    },
+    {
+      "id": "grave-seasons",
+      "title": "Grave Seasons",
+      "headingHtml": "Grave Seasons",
+      "date": "2027-03-09",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch",
+      "image": {
+        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3255110/4147ac320e25fa3728e80dc0a14608d28a93d49a/header.jpg?t=1798098716",
+        "alt": "Imagen oficial de Grave Seasons",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.blumhouse.com/games/grave-seasons",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Grave Seasons"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://www.gamespress.com/Blumhouse-Games-Shares-New-Gameplay-of-Horror-Meets-Farming-Sim-Grave-",
+        "official": true,
+        "host": "www.gamespress.com",
+        "checkedAt": "2026-12-30",
+        "evidence": {
+          "title": "Grave Seasons",
+          "releaseDate": "2027-03-09",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=iXYezAS1sZc"
     },
     {
       "id": "shadow-of-the-road",
@@ -10014,6 +10176,56 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=Xi9x7oYr1xI"
+    },
+    {
+      "id": "the-apothecary-diaries-the-false-imperial-brother",
+      "title": "The Apothecary Diaries: The False Imperial Brother",
+      "headingHtml": "The Apothecary Diaries: The False Imperial Brother",
+      "date": "2027-03-18",
+      "platformKeys": [
+        "ps5",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · PC · Switch 2 · Switch",
+      "image": {
+        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4905780/1aa8ffeedba87fc91d1f8873e476ed9e95c0a6db/header.jpg?t=1797295764",
+        "alt": "Imagen oficial de The Apothecary Diaries: The False Imperial Brother",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.koeitecmoeurope.com/theapothecarydiaries/uk/index.html",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de The Apothecary Diaries: The False Imperial Brother"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 63,
+      "source": {
+        "url": "https://www.koeitecmoeurope.com/news/uncover-the-secrets-behind-the-five-curses-in-koei-tecmos-the-apothecary-diaries-the-false-imperial-brother-releasing-18th-march-2027/",
+        "official": true,
+        "host": "www.koeitecmoeurope.com",
+        "checkedAt": "2026-12-30",
+        "evidence": {
+          "title": "The Apothecary Diaries: The False Imperial Brother",
+          "releaseDate": "2027-03-18",
+          "platforms": [
+            "ps5",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=hC2Qr3DawZQ"
     },
     {
       "id": "resident-evil-requiem-echoes-of-spencer",
@@ -10430,6 +10642,60 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=0oNm_yt4h7s"
+    },
+    {
+      "id": "melty-blood-twi-lumina",
+      "title": "MELTY BLOOD: TWI-LUMINA",
+      "headingHtml": "MELTY BLOOD: TWI-LUMINA",
+      "date": "2027-04-22",
+      "platformKeys": [
+        "ps5",
+        "ps4",
+        "xbox",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · PS4 · Xbox One · PC · Switch 2 · Switch",
+      "image": {
+        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4113000/475ef7b77db69201f849c024ac52b9d7cf90a983/header.jpg?t=1796869507",
+        "alt": "Imagen oficial de MELTY BLOOD: TWI-LUMINA",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://meltyblood.twilumina-en.com/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de MELTY BLOOD: TWI-LUMINA"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Edición",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 65,
+      "source": {
+        "url": "https://meltyblood.twilumina-en.com/",
+        "official": true,
+        "host": "meltyblood.twilumina-en.com",
+        "checkedAt": "2026-12-30",
+        "evidence": {
+          "title": "MELTY BLOOD: TWI-LUMINA",
+          "releaseDate": "2027-04-22",
+          "platforms": [
+            "ps5",
+            "ps4",
+            "xbox",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=-itIG-yUwFA"
     },
     {
       "id": "mega-man-dual-override",

@@ -7103,8 +7103,6 @@
       ],
       "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch 2",
       "image": {
-        "provider": "rawg",
-        "query": "Armatus",
         "src": "https://fictions.com/media/pages/games/efc87679cc-1786041386/armatus_pdpbackgroundimage-720x.jpg",
         "alt": "Imagen oficial de Armatus",
         "className": "",
@@ -9624,12 +9622,16 @@
       "image": {
         "provider": "rawg",
         "query": "Wo Long 2: Wings of Ember",
-        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4507990/2e346f13c6ee23292e500246be1089d5ba971763/header.jpg?t=1798188587",
+        "src": "https://media.rawg.io/media/screenshots/153/1539bc00fa7b560b2bab7b5c6b8914b5.jpg",
         "alt": "Imagen oficial de Wo Long 2: Wings of Ember",
         "className": "",
         "gridArt": "",
         "poster": "",
-        "legacy": false
+        "legacy": false,
+        "rawgId": 1021532,
+        "rawgSlug": "wo-long-2-wings-of-ember",
+        "rawgPage": "https://rawg.io/games/wo-long-2-wings-of-ember",
+        "rawgImageType": "background"
       },
       "store": {
         "url": "https://www.koeitecmoeurope.com/games/wo-long-2-wings-of-ember/",
@@ -9784,8 +9786,6 @@
       ],
       "platformsHtml": "PS5 · Xbox Series X|S · PC · Switch",
       "image": {
-        "provider": "rawg",
-        "query": "Grave Seasons",
         "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3255110/4147ac320e25fa3728e80dc0a14608d28a93d49a/header.jpg?t=1798098716",
         "alt": "Imagen oficial de Grave Seasons",
         "className": "",
@@ -10189,8 +10189,6 @@
       ],
       "platformsHtml": "PS5 · PC · Switch 2 · Switch",
       "image": {
-        "provider": "rawg",
-        "query": "The Apothecary Diaries: The False Imperial Brother",
         "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4905780/1aa8ffeedba87fc91d1f8873e476ed9e95c0a6db/header.jpg?t=1797295764",
         "alt": "Imagen oficial de The Apothecary Diaries: The False Imperial Brother",
         "className": "",
@@ -10659,8 +10657,6 @@
       ],
       "platformsHtml": "PS5 · PS4 · Xbox One · PC · Switch 2 · Switch",
       "image": {
-        "provider": "rawg",
-        "query": "MELTY BLOOD: TWI-LUMINA",
         "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4113000/475ef7b77db69201f849c024ac52b9d7cf90a983/header.jpg?t=1796869507",
         "alt": "Imagen oficial de MELTY BLOOD: TWI-LUMINA",
         "className": "",

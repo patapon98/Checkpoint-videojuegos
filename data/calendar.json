@@ -7143,6 +7143,58 @@
       "trailer": "https://www.youtube.com/watch?v=7iblWufbAPI"
     },
     {
+      "id": "emberville",
+      "title": "Emberville",
+      "headingHtml": "Emberville",
+      "date": "2027-01-07",
+      "platformKeys": [
+        "pc"
+      ],
+      "platformsHtml": "PC (acceso anticipado)",
+      "image": {
+        "provider": "rawg",
+        "query": "Emberville",
+        "src": "https://media.rawg.io/media/screenshots/a65/a65915e30efd086919dafcb7f79a6b79.jpg",
+        "alt": "Imagen oficial de Emberville",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 1016708,
+        "rawgSlug": "emberville",
+        "rawgPage": "https://rawg.io/games/emberville",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/2295170/Emberville/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Emberville"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 55,
+      "source": {
+        "url": "https://store.steampowered.com/app/2295170/Emberville/",
+        "official": true,
+        "host": "store.steampowered.com",
+        "checkedAt": "2026-12-31",
+        "evidence": {
+          "title": "Emberville",
+          "releaseDate": "2027-01-07",
+          "platforms": [
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=hPsCEHnjBJc"
+    },
+    {
       "id": "13z-the-zodiac-trials",
       "title": "13Z: The Zodiac Trials",
       "headingHtml": "13Z: The Zodiac Trials",
@@ -8196,6 +8248,52 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=upnkhFNuD_w"
+    },
+    {
+      "id": "earth-defense-force-6-switch-2",
+      "title": "EARTH DEFENSE FORCE 6 for Nintendo Switch 2",
+      "headingHtml": "EARTH DEFENSE FORCE 6 for Nintendo Switch 2",
+      "date": "2027-01-28",
+      "platformKeys": [
+        "switch"
+      ],
+      "platformsHtml": "Switch 2",
+      "image": {
+        "src": "https://www.d3p.co.jp/edf_switch2/edf6/assets/images/about-ss-01.jpg",
+        "alt": "Imagen oficial de EARTH DEFENSE FORCE 6 for Nintendo Switch 2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.d3p.co.jp/edf_switch2/edf6/en/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de EARTH DEFENSE FORCE 6 for Nintendo Switch 2"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Nueva plataforma",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 65,
+      "source": {
+        "url": "https://www.d3p.co.jp/edf_switch2/edf6/en/",
+        "official": true,
+        "host": "www.d3p.co.jp",
+        "checkedAt": "2026-12-31",
+        "evidence": {
+          "title": "EARTH DEFENSE FORCE 6 for Nintendo Switch 2",
+          "releaseDate": "2027-01-28",
+          "platforms": [
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=Z3d5KZa32t8"
     },
     {
       "id": "elta-defy-all-gods",
@@ -10386,6 +10484,62 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=b1KnVnosMNc"
+    },
+    {
+      "id": "erosion",
+      "title": "Erosion",
+      "headingHtml": "Erosion",
+      "date": "2027-04-02",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC",
+      "image": {
+        "provider": "rawg",
+        "query": "Erosion",
+        "src": "https://media.rawg.io/media/screenshots/f90/f90b60b77a4a52784a0748f7575bf7e9.jpg",
+        "alt": "Imagen oficial de Erosion",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 286978,
+        "rawgSlug": "erosion",
+        "rawgPage": "https://rawg.io/games/erosion",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/3211720/Erosion/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Erosion"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 60,
+      "source": {
+        "url": "https://pressreleases.triplepointpr.com/2026/12/03/erosion-launches-april-2-2027-free-open-playtest-now-live-on-steam/",
+        "official": true,
+        "host": "pressreleases.triplepointpr.com",
+        "checkedAt": "2026-12-31",
+        "evidence": {
+          "title": "Erosion",
+          "releaseDate": "2027-04-02",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=jE9CgJ2X4w0"
     },
     {
       "id": "exodus",

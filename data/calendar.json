@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "region": "España y Europa",
   "settings": {
     "archiveMonths": 1,
@@ -9096,56 +9096,6 @@
       "trailer": "https://www.youtube.com/watch?v=4qHEQ2CyOoA"
     },
     {
-      "id": "warhammer-40000-dark-heresy",
-      "title": "Warhammer 40,000: Dark Heresy",
-      "headingHtml": "Warhammer 40,000: Dark Heresy",
-      "date": "2027-02-25",
-      "platformKeys": [
-        "ps5",
-        "xbox",
-        "pc"
-      ],
-      "platformsHtml": "PS5 · Xbox Series X|S · PC",
-      "image": {
-        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg?t=1794240130",
-        "alt": "Warhammer 40,000: Dark Heresy",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false
-      },
-      "store": {
-        "url": "https://store.steampowered.com/app/3710600/Warhammer_40000_Dark_Heresy/",
-        "title": "Wishlist en Steam",
-        "ariaLabel": "Añadir Warhammer 40,000: Dark Heresy a la lista de deseados en Steam"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": null,
-      "badge": {
-        "class": "hype hype-high",
-        "text": "Hype alto"
-      },
-      "priority": 70,
-      "source": {
-        "url": "https://www.gamespress.com/Warhammer-40000-Dark-Heresy-Launch-Delayed-to-February-25th",
-        "official": true,
-        "host": "www.gamespress.com",
-        "checkedAt": "2026-12-30",
-        "evidence": {
-          "title": "Warhammer 40,000: Dark Heresy",
-          "releaseDate": "2027-02-25",
-          "platforms": [
-            "ps5",
-            "xbox",
-            "pc"
-          ]
-        }
-      },
-      "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=PKccIqfBskc"
-    },
-    {
       "id": "atelier-karia",
       "title": "Atelier Karia: The Night Kingdom & the Guide of Memories",
       "headingHtml": "Atelier Karia: The Night Kingdom &amp; the Guide of Memories",
@@ -9242,6 +9192,56 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=F1oeWfFW1Fk"
+    },
+    {
+      "id": "warhammer-40000-dark-heresy",
+      "title": "Warhammer 40,000: Dark Heresy",
+      "headingHtml": "Warhammer 40,000: Dark Heresy",
+      "date": "2027-02-25",
+      "platformKeys": [
+        "ps5",
+        "xbox",
+        "pc"
+      ],
+      "platformsHtml": "PS5 · Xbox Series X|S · PC",
+      "image": {
+        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg?t=1794240130",
+        "alt": "Warhammer 40,000: Dark Heresy",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/3710600/Warhammer_40000_Dark_Heresy/",
+        "title": "Wishlist en Steam",
+        "ariaLabel": "Añadir Warhammer 40,000: Dark Heresy a la lista de deseados en Steam"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://www.gamespress.com/Warhammer-40000-Dark-Heresy-Launch-Delayed-to-February-25th",
+        "official": true,
+        "host": "www.gamespress.com",
+        "checkedAt": "2026-12-30",
+        "evidence": {
+          "title": "Warhammer 40,000: Dark Heresy",
+          "releaseDate": "2027-02-25",
+          "platforms": [
+            "ps5",
+            "xbox",
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=PKccIqfBskc"
     },
     {
       "id": "ys-viii-lacrimosa-of-dana-switch-2",
@@ -10076,6 +10076,56 @@
       "trailer": "https://www.youtube.com/watch?v=Jom-jxUEqJg"
     },
     {
+      "id": "the-apothecary-diaries-the-false-imperial-brother",
+      "title": "The Apothecary Diaries: The False Imperial Brother",
+      "headingHtml": "The Apothecary Diaries: The False Imperial Brother",
+      "date": "2027-03-18",
+      "platformKeys": [
+        "ps5",
+        "pc",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · PC · Switch 2 · Switch",
+      "image": {
+        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4905780/1aa8ffeedba87fc91d1f8873e476ed9e95c0a6db/header.jpg?t=1797295764",
+        "alt": "Imagen oficial de The Apothecary Diaries: The False Imperial Brother",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.koeitecmoeurope.com/theapothecarydiaries/uk/index.html",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de The Apothecary Diaries: The False Imperial Brother"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 63,
+      "source": {
+        "url": "https://www.koeitecmoeurope.com/news/uncover-the-secrets-behind-the-five-curses-in-koei-tecmos-the-apothecary-diaries-the-false-imperial-brother-releasing-18th-march-2027/",
+        "official": true,
+        "host": "www.koeitecmoeurope.com",
+        "checkedAt": "2026-12-30",
+        "evidence": {
+          "title": "The Apothecary Diaries: The False Imperial Brother",
+          "releaseDate": "2027-03-18",
+          "platforms": [
+            "ps5",
+            "pc",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=hC2Qr3DawZQ"
+    },
+    {
       "id": "the-duskbloods",
       "title": "The Duskbloods",
       "headingHtml": "The Duskbloods",
@@ -10176,56 +10226,6 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=Xi9x7oYr1xI"
-    },
-    {
-      "id": "the-apothecary-diaries-the-false-imperial-brother",
-      "title": "The Apothecary Diaries: The False Imperial Brother",
-      "headingHtml": "The Apothecary Diaries: The False Imperial Brother",
-      "date": "2027-03-18",
-      "platformKeys": [
-        "ps5",
-        "pc",
-        "switch"
-      ],
-      "platformsHtml": "PS5 · PC · Switch 2 · Switch",
-      "image": {
-        "src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4905780/1aa8ffeedba87fc91d1f8873e476ed9e95c0a6db/header.jpg?t=1797295764",
-        "alt": "Imagen oficial de The Apothecary Diaries: The False Imperial Brother",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false
-      },
-      "store": {
-        "url": "https://www.koeitecmoeurope.com/theapothecarydiaries/uk/index.html",
-        "title": "Ver ficha oficial",
-        "ariaLabel": "Ver la ficha oficial de The Apothecary Diaries: The False Imperial Brother"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": null,
-      "badge": {
-        "class": "hype hype-mid",
-        "text": "Interesante"
-      },
-      "priority": 63,
-      "source": {
-        "url": "https://www.koeitecmoeurope.com/news/uncover-the-secrets-behind-the-five-curses-in-koei-tecmos-the-apothecary-diaries-the-false-imperial-brother-releasing-18th-march-2027/",
-        "official": true,
-        "host": "www.koeitecmoeurope.com",
-        "checkedAt": "2026-12-30",
-        "evidence": {
-          "title": "The Apothecary Diaries: The False Imperial Brother",
-          "releaseDate": "2027-03-18",
-          "platforms": [
-            "ps5",
-            "pc",
-            "switch"
-          ]
-        }
-      },
-      "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=hC2Qr3DawZQ"
     },
     {
       "id": "resident-evil-requiem-echoes-of-spencer",
@@ -11262,5 +11262,5 @@
       "trailer": "https://www.youtube.com/watch?v=xDTTmhk7ME4"
     }
   ],
-  "renderState": "ae9bf878ed0f"
+  "renderState": "99a148793836"
 }

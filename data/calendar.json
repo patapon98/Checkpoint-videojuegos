@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "region": "España y Europa",
   "settings": {
     "archiveMonths": 1,
@@ -7930,6 +7930,52 @@
       "trailer": "https://www.youtube.com/watch?v=-5rTTbO4WWw"
     },
     {
+      "id": "earth-defense-force-6-switch-2",
+      "title": "EARTH DEFENSE FORCE 6 for Nintendo Switch 2",
+      "headingHtml": "EARTH DEFENSE FORCE 6 for Nintendo Switch 2",
+      "date": "2027-01-28",
+      "platformKeys": [
+        "switch"
+      ],
+      "platformsHtml": "Switch 2",
+      "image": {
+        "src": "https://www.d3p.co.jp/edf_switch2/edf6/assets/images/about-ss-01.jpg",
+        "alt": "Imagen oficial de EARTH DEFENSE FORCE 6 for Nintendo Switch 2",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.d3p.co.jp/edf_switch2/edf6/en/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de EARTH DEFENSE FORCE 6 for Nintendo Switch 2"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Nueva plataforma",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 65,
+      "source": {
+        "url": "https://www.d3p.co.jp/edf_switch2/edf6/en/",
+        "official": true,
+        "host": "www.d3p.co.jp",
+        "checkedAt": "2026-12-31",
+        "evidence": {
+          "title": "EARTH DEFENSE FORCE 6 for Nintendo Switch 2",
+          "releaseDate": "2027-01-28",
+          "platforms": [
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=Z3d5KZa32t8"
+    },
+    {
       "id": "fate-extra-record",
       "title": "Fate/EXTRA Record",
       "headingHtml": "Fate/EXTRA Record <span class=\"tag-dlc\">Remake</span>",
@@ -8248,52 +8294,6 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=upnkhFNuD_w"
-    },
-    {
-      "id": "earth-defense-force-6-switch-2",
-      "title": "EARTH DEFENSE FORCE 6 for Nintendo Switch 2",
-      "headingHtml": "EARTH DEFENSE FORCE 6 for Nintendo Switch 2",
-      "date": "2027-01-28",
-      "platformKeys": [
-        "switch"
-      ],
-      "platformsHtml": "Switch 2",
-      "image": {
-        "src": "https://www.d3p.co.jp/edf_switch2/edf6/assets/images/about-ss-01.jpg",
-        "alt": "Imagen oficial de EARTH DEFENSE FORCE 6 for Nintendo Switch 2",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false
-      },
-      "store": {
-        "url": "https://www.d3p.co.jp/edf_switch2/edf6/en/",
-        "title": "Ver ficha oficial",
-        "ariaLabel": "Ver la ficha oficial de EARTH DEFENSE FORCE 6 for Nintendo Switch 2"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": "Nueva plataforma",
-      "badge": {
-        "class": "hype hype-mid",
-        "text": "Interesante"
-      },
-      "priority": 65,
-      "source": {
-        "url": "https://www.d3p.co.jp/edf_switch2/edf6/en/",
-        "official": true,
-        "host": "www.d3p.co.jp",
-        "checkedAt": "2026-12-31",
-        "evidence": {
-          "title": "EARTH DEFENSE FORCE 6 for Nintendo Switch 2",
-          "releaseDate": "2027-01-28",
-          "platforms": [
-            "switch"
-          ]
-        }
-      },
-      "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=Z3d5KZa32t8"
     },
     {
       "id": "elta-defy-all-gods",
@@ -10434,58 +10434,6 @@
       "trailer": "https://www.youtube.com/watch?v=5oWC99EJfC0"
     },
     {
-      "id": "spyro-a-realm-beyond",
-      "title": "Spyro: A Realm Beyond",
-      "headingHtml": "Spyro: A Realm Beyond",
-      "date": "2027-04-02",
-      "platformKeys": [
-        "xbox",
-        "pc",
-        "ps5",
-        "switch"
-      ],
-      "platformsHtml": "Xbox Series X|S · PC · PS5 · Switch 2",
-      "image": {
-        "src": "https://www.spyrothedragon.com/content/dam/atvi/spyro/sarb/meta/Meta_A-Realm-Beyond.png",
-        "alt": "Spyro: A Realm Beyond",
-        "className": "",
-        "gridArt": "",
-        "poster": "",
-        "legacy": false
-      },
-      "store": {
-        "url": "https://www.spyrothedragon.com/",
-        "title": "Ver ficha oficial",
-        "ariaLabel": "Ver la ficha oficial de Spyro: A Realm Beyond"
-      },
-      "affiliate": null,
-      "review": null,
-      "tag": null,
-      "badge": {
-        "class": "hype hype-high",
-        "text": "Hype alto"
-      },
-      "priority": 70,
-      "source": {
-        "url": "https://www.spyrothedragon.com/",
-        "official": true,
-        "host": "www.spyrothedragon.com",
-        "checkedAt": "2026-12-11",
-        "evidence": {
-          "title": "Spyro: A Realm Beyond",
-          "releaseDate": "2027-04-02",
-          "platforms": [
-            "xbox",
-            "pc",
-            "ps5",
-            "switch"
-          ]
-        }
-      },
-      "legacy": false,
-      "trailer": "https://www.youtube.com/watch?v=b1KnVnosMNc"
-    },
-    {
       "id": "erosion",
       "title": "Erosion",
       "headingHtml": "Erosion",
@@ -10540,6 +10488,58 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=jE9CgJ2X4w0"
+    },
+    {
+      "id": "spyro-a-realm-beyond",
+      "title": "Spyro: A Realm Beyond",
+      "headingHtml": "Spyro: A Realm Beyond",
+      "date": "2027-04-02",
+      "platformKeys": [
+        "xbox",
+        "pc",
+        "ps5",
+        "switch"
+      ],
+      "platformsHtml": "Xbox Series X|S · PC · PS5 · Switch 2",
+      "image": {
+        "src": "https://www.spyrothedragon.com/content/dam/atvi/spyro/sarb/meta/Meta_A-Realm-Beyond.png",
+        "alt": "Spyro: A Realm Beyond",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://www.spyrothedragon.com/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Spyro: A Realm Beyond"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-high",
+        "text": "Hype alto"
+      },
+      "priority": 70,
+      "source": {
+        "url": "https://www.spyrothedragon.com/",
+        "official": true,
+        "host": "www.spyrothedragon.com",
+        "checkedAt": "2026-12-11",
+        "evidence": {
+          "title": "Spyro: A Realm Beyond",
+          "releaseDate": "2027-04-02",
+          "platforms": [
+            "xbox",
+            "pc",
+            "ps5",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=b1KnVnosMNc"
     },
     {
       "id": "exodus",
@@ -11416,5 +11416,5 @@
       "trailer": "https://www.youtube.com/watch?v=xDTTmhk7ME4"
     }
   ],
-  "renderState": "99a148793836"
+  "renderState": "d2a1ba62ab24"
 }

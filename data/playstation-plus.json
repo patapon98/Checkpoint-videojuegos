@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2027-01-01",
   "region": "España y Europa",
   "months": [
+    {
+      "id": "2027-01",
+      "label": "Enero 2027",
+      "availability": "Añadidos en enero",
+      "headline": "PlayStation Plus en enero de 2027",
+      "source": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+      "groups": [
+        {
+          "id": "essential",
+          "label": "Essential",
+          "access": "Disponible también para Extra y Premium",
+          "games": [
+            {
+              "title": "Ghost of Yōtei Legends",
+              "platforms": [
+                "PS5"
+              ],
+              "available": "Añadidos en enero",
+              "image": "https://blog.playstation.com/uploads/2026/12/dbd9ad4891f0a91b258ff91ff44c7748bfe25678.jpg",
+              "source": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+            },
+            {
+              "title": "Kena: Bridge of Spirits",
+              "platforms": [
+                "PS5",
+                "PS4"
+              ],
+              "available": "Añadidos en enero",
+              "image": "https://blog.playstation.com/uploads/2026/12/55b1f142ac490412416ac47b7b4665b2fabd7613.jpg",
+              "source": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+            },
+            {
+              "title": "Party Animals",
+              "platforms": [
+                "PS5"
+              ],
+              "available": "Añadidos en enero",
+              "image": "https://blog.playstation.com/uploads/2026/12/846b403c6a6afaf6c7f31967f1ad77e260d686f8.jpg",
+              "source": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+            },
+            {
+              "title": "Tails of Iron 2: Whiskers of Winter",
+              "platforms": [
+                "PS5",
+                "PS4"
+              ],
+              "available": "Añadidos en enero",
+              "image": "https://blog.playstation.com/uploads/2026/12/65716db5eca686c59e0152b963ddb24cbeb24f6e.jpg",
+              "source": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+            }
+          ]
+        },
+        {
+          "id": "extra",
+          "label": "Extra",
+          "access": "También disponible para Premium",
+          "pending": "Sony todavía no ha anunciado el catálogo de enero. Esta sección se completará cuando se publique la información oficial."
+        },
+        {
+          "id": "premium",
+          "label": "Premium",
+          "access": "Clásicos y ventajas adicionales",
+          "pending": "Los clásicos y añadidos de Premium para enero todavía no se han anunciado oficialmente."
+        }
+      ]
+    },
     {
       "id": "2026-11",
       "label": "Noviembre 2026",

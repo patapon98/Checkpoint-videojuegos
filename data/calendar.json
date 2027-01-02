@@ -7364,7 +7364,7 @@
         "ps5",
         "pc"
       ],
-      "platformsHtml": "PS5 · PC",
+      "platformsHtml": "PS5 · PC · iOS · Android",
       "image": {
         "provider": "rawg",
         "query": "ANANTA",
@@ -7393,10 +7393,10 @@
       },
       "priority": 70,
       "source": {
-        "url": "https://www.anantagame.com/fab/",
+        "url": "https://www.neteasegames.com/news/ananta/20261230/44189_1323685.html",
         "official": true,
-        "host": "www.anantagame.com",
-        "checkedAt": "2026-08-28",
+        "host": "www.neteasegames.com",
+        "checkedAt": "2027-01-02",
         "evidence": {
           "title": "ANANTA",
           "releaseDate": "2027-01-15",
@@ -7876,6 +7876,106 @@
       },
       "legacy": false,
       "trailer": "https://www.youtube.com/watch?v=HTJG447B4ak"
+    },
+    {
+      "id": "demon-tides-consolas",
+      "title": "Demon Tides",
+      "headingHtml": "Demon Tides",
+      "date": "2027-01-21",
+      "platformKeys": [
+        "ps5",
+        "switch"
+      ],
+      "platformsHtml": "PS5 · Switch 2 · Switch",
+      "image": {
+        "provider": "rawg",
+        "query": "Demon Tides",
+        "src": "https://media.rawg.io/media/games/66a/66acfbe114b56b0b31b961d8a2ac86ce.jpg",
+        "alt": "Imagen oficial de Demon Tides",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false,
+        "rawgId": 1016105,
+        "rawgSlug": "demon-tides",
+        "rawgPage": "https://rawg.io/games/demon-tides",
+        "rawgImageType": "background"
+      },
+      "store": {
+        "url": "https://www.fabraz.com/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de Demon Tides"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": "Nueva plataforma",
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 57,
+      "source": {
+        "url": "https://steamcommunity.com/app/2585890/announcements/",
+        "official": true,
+        "host": "steamcommunity.com",
+        "checkedAt": "2027-01-02",
+        "evidence": {
+          "title": "Demon Tides",
+          "releaseDate": "2027-01-21",
+          "platforms": [
+            "ps5",
+            "switch"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=4g9hmjD_WTM"
+    },
+    {
+      "id": "rollercoaster-tycoon-wonderworks",
+      "title": "RollerCoaster Tycoon® Wonderworks",
+      "headingHtml": "RollerCoaster Tycoon® Wonderworks",
+      "date": "2027-01-21",
+      "platformKeys": [
+        "pc"
+      ],
+      "platformsHtml": "PC (acceso anticipado)",
+      "image": {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734550/c88498e7a4f1d407f5e5b5d453d5e5bf197229ec/header.jpg?t=1797456558",
+        "alt": "Imagen oficial de RollerCoaster Tycoon® Wonderworks",
+        "className": "",
+        "gridArt": "",
+        "poster": "",
+        "legacy": false
+      },
+      "store": {
+        "url": "https://store.steampowered.com/app/4734550/RollerCoaster_Tycoon_Wonderworks/",
+        "title": "Ver ficha oficial",
+        "ariaLabel": "Ver la ficha oficial de RollerCoaster Tycoon® Wonderworks"
+      },
+      "affiliate": null,
+      "review": null,
+      "tag": null,
+      "badge": {
+        "class": "hype hype-mid",
+        "text": "Interesante"
+      },
+      "priority": 63,
+      "source": {
+        "url": "https://store.steampowered.com/app/4734550/RollerCoaster_Tycoon_Wonderworks/",
+        "official": true,
+        "host": "store.steampowered.com",
+        "checkedAt": "2027-01-02",
+        "evidence": {
+          "title": "RollerCoaster Tycoon® Wonderworks",
+          "releaseDate": "2027-01-21",
+          "platforms": [
+            "pc"
+          ]
+        }
+      },
+      "legacy": false,
+      "trailer": "https://www.youtube.com/watch?v=QWsU277r8OM"
     },
     {
       "id": "forza-horizon-6-ps5",
